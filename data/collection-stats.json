@@ -1,40 +1,34 @@
 {
-  "generatedAt": "2026-07-27T18:13:15.428Z",
-  "statsToday": "2026-07-27",
-  "scoringToday": "2026-07-28",
-  "total": 1889,
-  "relevant": 1594,
-  "verifiedTotal": 897,
-  "amountTotal": 446,
-  "verifiedPct": 47,
+  "generatedAt": "2026-11-29T09:39:59.151Z",
+  "statsToday": "2026-11-29",
+  "scoringToday": "2026-11-29",
+  "total": 1635,
+  "relevant": 1383,
+  "verifiedTotal": 639,
+  "amountTotal": 346,
+  "verifiedPct": 39,
   "sources": [
     {
       "source": "기업마당",
-      "count": 1462,
-      "verified": 848,
-      "amount": 439
+      "count": 1295,
+      "verified": 624,
+      "amount": 345
     },
     {
       "source": "기업마당-행사",
-      "count": 227,
-      "verified": 49,
-      "amount": 7
+      "count": 148,
+      "verified": 15,
+      "amount": 1
     },
     {
       "source": "S2Bridge",
-      "count": 125,
+      "count": 131,
       "verified": 0,
       "amount": 0
     },
     {
       "source": "CCEI",
-      "count": 65,
-      "verified": 0,
-      "amount": 0
-    },
-    {
-      "source": "KOCCA",
-      "count": 6,
+      "count": 55,
       "verified": 0,
       "amount": 0
     },
@@ -43,150 +37,156 @@
       "count": 4,
       "verified": 0,
       "amount": 0
+    },
+    {
+      "source": "KOCCA",
+      "count": 2,
+      "verified": 0,
+      "amount": 0
     }
   ],
   "verdicts": {
-    "바로 지원": 45,
-    "준비 후 지원": 1009,
-    "모니터링": 529,
-    "비추천": 11
+    "바로 지원": 6,
+    "준비 후 지원": 246,
+    "모니터링": 1131,
+    "비추천": 0
   },
   "deadline": {
-    "active": 553,
-    "soon7": 242,
-    "expired": 240,
-    "undated": 854
+    "active": 304,
+    "soon7": 203,
+    "expired": 201,
+    "undated": 927
   },
   "kinds": {
-    "지원사업": 1636,
-    "행사": 253
+    "지원사업": 1458,
+    "행사": 177
   },
   "regions": {
-    "전국/기관": 536,
-    "인천": 97,
-    "대구": 69,
-    "대전": 44,
-    "서울": 144,
-    "제주": 47,
-    "미상": 10,
-    "울산": 59,
-    "전북": 62,
-    "경기": 186,
-    "부산": 67,
-    "강원": 79,
+    "전국/기관": 396,
+    "인천": 87,
+    "대구": 53,
+    "대전": 38,
+    "서울": 120,
+    "제주": 45,
+    "미상": 6,
+    "울산": 54,
+    "경기": 157,
     "전남": 2,
     "세종": 17,
-    "충남": 57,
-    "충북": 70,
-    "경북": 138,
-    "광주": 124,
-    "경남": 81
+    "강원": 90,
+    "충북": 59,
+    "광주": 121,
+    "전북": 55,
+    "부산": 61,
+    "충남": 55,
+    "경남": 113,
+    "경북": 106
   },
   "categories": {
+    "기타": 38,
+    "네트워킹": 18,
+    "IR데모데이": 6,
     "액셀러레이팅": 8,
     "오픈이노베이션": 17,
     "글로벌": 12,
-    "네트워킹": 16,
-    "기타": 46,
     "보육": 26,
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
-    "IR데모데이": 5,
     "컨퍼런스": 6,
-    "사업공고": 65,
-    "콘텐츠": 6,
-    "기술": 296,
-    "수출": 251,
-    "내수": 116,
-    "금융": 198,
-    "인력": 256,
-    "경영": 459,
-    "창업": 96
+    "사업공고": 55,
+    "콘텐츠": 2,
+    "창업": 89,
+    "경영": 453,
+    "기술": 229,
+    "수출": 156,
+    "금융": 229,
+    "내수": 77,
+    "인력": 204
   },
   "soon": [
     {
-      "title": "[경기] 2026년 3차 수출역량강화 특화교육 교육생 모집",
+      "title": "신한 스퀘어브릿지 청년 잡페어",
+      "source": "S2Bridge",
+      "region": "전국/기관",
+      "deadline": "2026-11-29",
+      "url": "https://s2bridge.com/"
+    },
+    {
+      "title": "[경기] 연천군 2026년 2차 신성장 동력 창출을 위한 그린바이오산업 육성을 위한 식품ㆍ그린바이오 기업지원 프로그램 수혜기업 모집 공고(시군구연고산업육성사업)",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-11-29",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128088"
+    },
+    {
+      "title": "중국 상해 국제 수처리 및 소각발전 폐기물 전시회 참가 공고",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-11-29",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128050"
+    },
+    {
+      "title": "[대구] 2026년 미래비즈니스발전소 청년 창업 실무 아카데미 참여자 모집 안내",
       "source": "기업마당-행사",
-      "region": "전국/기관",
-      "deadline": "2026-07-27",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069046"
+      "region": "대구",
+      "deadline": "2026-11-29",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069856"
     },
     {
-      "title": "[전국] 2026년 7월 국가인적자원개발 컨소시엄 재직자 훈련 하루 만에 끝내는 생성형 AI 실무 훈련생 모집",
+      "title": "[전국] 2026년 클라우드 서비스 보안인증(CSAP) 교육 안내",
       "source": "기업마당-행사",
-      "region": "경기",
-      "deadline": "2026-07-27",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069005"
+      "region": "서울",
+      "deadline": "2026-11-29",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069447"
     },
     {
-      "title": "2026년 해양수산 대ㆍ중소기업구매상담회 중소기업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124725"
+      "title": "「AI 기반 R&D 전략수립 컨설팅」 참여기업 모집 공고",
+      "source": "CCEI",
+      "region": "울산",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10590&menu_type=00040001"
     },
     {
-      "title": "2026년 하반기 2차 해외 스타트업 행사 참가기업 연장 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124720"
+      "title": "「AI 활용 기반 R&D 사업계획서 작성 지원사업」 참여기업 모집 공고",
+      "source": "CCEI",
+      "region": "울산",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10534&menu_type=00040001"
     },
     {
-      "title": "[전남] 2026년 하반기 사회적경제기업 온라인 판로개척 지원 입점 업체 모집 공고",
-      "source": "기업마당",
-      "region": "광주",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124689"
+      "title": "[상시모집] 대구 창업-BuS Station IR 참여기업 모집 공고",
+      "source": "CCEI",
+      "region": "대구",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10495&menu_type=00040001"
     },
     {
-      "title": "[경기] 2027년 미국 라스베가스 소비자 전자제품 전시회(CES) 경기도관 참가기업 모집 공고",
-      "source": "기업마당",
-      "region": "경기",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124679"
+      "title": "2026년 글로벌 소셜 플라잉스타 참여기업 모집",
+      "source": "CCEI",
+      "region": "대전",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10470&menu_type=00040001"
     },
     {
-      "title": "[충남] 2026년 유럽(독일ㆍ프랑스) 시장개척단 참가기업 모집 공고",
-      "source": "기업마당",
-      "region": "충남",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124611"
+      "title": "[모집공고] D-tech 혁신빌드업",
+      "source": "CCEI",
+      "region": "대전",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10461&menu_type=00040001"
     },
     {
-      "title": "호주 그린ㆍ에너지 시장개척단 참가기업 추가모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124603"
+      "title": "(울산청년지원센터)「주거브랜치(청년1939라운지) 공간활성화 지원사업」커뮤니티 모집 공고",
+      "source": "CCEI",
+      "region": "울산",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10436&menu_type=00040002"
     },
     {
-      "title": "2026년 협업지능 피지컬AI 기반 SW플랫폼 연구개발 생태계 조성 사업 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124553"
-    },
-    {
-      "title": "2026년 중소기업 국내ㆍ외 판로개척 및 마케팅 유공 포상 후보자 모집 연장 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124538"
-    },
-    {
-      "title": "2026년 인간-AI 협업형 LAM 개발ㆍ글로벌 실증 사업 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124527"
-    },
-    {
-      "title": "2026년 GP USA 시카고 참가기업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-07-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124514"
+      "title": "2026 서울창조경제혁신센터 창업 BuS 참여기업 모집 (~상시)",
+      "source": "CCEI",
+      "region": "서울",
+      "deadline": "2026-11-30",
+      "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10359&menu_type=00040001"
     }
   ]
 }
