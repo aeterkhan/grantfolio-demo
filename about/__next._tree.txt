@@ -1,5 +1,5 @@
-:HL["/grantfolio-demo/_next/static/chunks/3ekj50eolqh9i.css","style"]
+:HL["/grantfolio-demo/_next/static/chunks/00bbc5chg5iv0.css","style"]
 :HL["/grantfolio-demo/_next/static/chunks/3wjr9-l_zpvlr.css","style"]
 :HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"about","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"iAMrh6PSnr_uL4X1LIrEo"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"about","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"TUSp_a3ciML2-FxgeggG-"}
