@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-29T14:42:45.409Z",
-  "statsToday": "2026-11-29",
-  "scoringToday": "2026-11-29",
-  "total": 1635,
-  "relevant": 813,
-  "verifiedTotal": 592,
-  "amountTotal": 353,
-  "verifiedPct": 36,
+  "generatedAt": "2026-11-30T02:21:32.439Z",
+  "statsToday": "2026-11-30",
+  "scoringToday": "2026-11-30",
+  "total": 1631,
+  "relevant": 812,
+  "verifiedTotal": 662,
+  "amountTotal": 391,
+  "verifiedPct": 41,
   "sources": [
     {
       "source": "기업마당",
-      "count": 1295,
-      "verified": 580,
-      "amount": 352
+      "count": 1293,
+      "verified": 650,
+      "amount": 390
     },
     {
       "source": "기업마당-행사",
-      "count": 148,
+      "count": 146,
       "verified": 12,
       "amount": 1
     },
@@ -46,27 +46,27 @@
     }
   ],
   "verdicts": {
-    "바로 지원": 8,
-    "준비 후 지원": 437,
-    "모니터링": 288,
-    "비추천": 80
+    "바로 지원": 9,
+    "준비 후 지원": 432,
+    "모니터링": 289,
+    "비추천": 82
   },
   "deadline": {
-    "active": 304,
-    "soon7": 203,
-    "expired": 201,
+    "active": 286,
+    "soon7": 216,
+    "expired": 202,
     "undated": 927
   },
   "kinds": {
-    "지원사업": 1458,
-    "행사": 177
+    "지원사업": 1456,
+    "행사": 175
   },
   "regions": {
-    "전국/기관": 396,
+    "전국/기관": 394,
     "인천": 87,
     "대구": 53,
     "대전": 38,
-    "서울": 120,
+    "서울": 118,
     "제주": 45,
     "미상": 6,
     "울산": 54,
@@ -96,49 +96,14 @@
     "사업공고": 55,
     "콘텐츠": 2,
     "창업": 89,
-    "경영": 453,
+    "경영": 452,
     "기술": 229,
-    "수출": 156,
+    "수출": 155,
     "금융": 229,
     "내수": 77,
-    "인력": 204
+    "인력": 202
   },
   "soon": [
-    {
-      "title": "신한 스퀘어브릿지 청년 잡페어",
-      "source": "S2Bridge",
-      "region": "전국/기관",
-      "deadline": "2026-11-29",
-      "url": "https://s2bridge.com/"
-    },
-    {
-      "title": "[경기] 연천군 2026년 2차 신성장 동력 창출을 위한 그린바이오산업 육성을 위한 식품ㆍ그린바이오 기업지원 프로그램 수혜기업 모집 공고(시군구연고산업육성사업)",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-11-29",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128088"
-    },
-    {
-      "title": "중국 상해 국제 수처리 및 소각발전 폐기물 전시회 참가 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-11-29",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128050"
-    },
-    {
-      "title": "[대구] 2026년 미래비즈니스발전소 청년 창업 실무 아카데미 참여자 모집 안내",
-      "source": "기업마당-행사",
-      "region": "대구",
-      "deadline": "2026-11-29",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069856"
-    },
-    {
-      "title": "[전국] 2026년 클라우드 서비스 보안인증(CSAP) 교육 안내",
-      "source": "기업마당-행사",
-      "region": "서울",
-      "deadline": "2026-11-29",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069447"
-    },
     {
       "title": "「AI 기반 R&D 전략수립 컨설팅」 참여기업 모집 공고",
       "source": "CCEI",
@@ -187,6 +152,41 @@
       "region": "서울",
       "deadline": "2026-11-30",
       "url": "https://ccei.creativekorea.or.kr/service/business_view.do?seq=10359&menu_type=00040001"
+    },
+    {
+      "title": "[경남] 2026년 4차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 수정 공고",
+      "source": "기업마당",
+      "region": "경남",
+      "deadline": "2026-11-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128131"
+    },
+    {
+      "title": "[경북] CES 2027 경상북도 글로벌 비즈니스 지원사업 모집 공고",
+      "source": "기업마당",
+      "region": "경북",
+      "deadline": "2026-11-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128117"
+    },
+    {
+      "title": "[충북] 옥천군 2026년 기업 정주여건 개선사업 모집 연장 공고",
+      "source": "기업마당",
+      "region": "충북",
+      "deadline": "2026-11-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128113"
+    },
+    {
+      "title": "[충남] 서천군 2026년 2차 일자리창출 우수기업 인증제 모집 공고",
+      "source": "기업마당",
+      "region": "충남",
+      "deadline": "2026-11-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128112"
+    },
+    {
+      "title": "2026년 한국건강증진개발원 기술자료 임치 계획 공고",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-11-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128103"
     }
   ]
 }
