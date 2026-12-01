@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T08:01:20.356Z",
+  "generatedAt": "2026-12-01T09:42:48.622Z",
   "statsToday": "2026-12-01",
   "scoringToday": "2026-12-01",
   "total": 1568,
   "relevant": 774,
-  "verifiedTotal": 647,
-  "amountTotal": 380,
-  "verifiedPct": 41,
+  "verifiedTotal": 712,
+  "amountTotal": 418,
+  "verifiedPct": 45,
   "sources": [
     {
       "source": "기업마당",
       "count": 1250,
-      "verified": 638,
-      "amount": 379
+      "verified": 703,
+      "amount": 417
     },
     {
       "source": "기업마당-행사",
@@ -46,8 +46,8 @@
     }
   ],
   "verdicts": {
-    "바로 지원": 7,
-    "준비 후 지원": 116,
+    "바로 지원": 8,
+    "준비 후 지원": 115,
     "모니터링": 645,
     "비추천": 6
   },
