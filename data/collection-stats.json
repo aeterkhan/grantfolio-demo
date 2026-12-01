@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T16:24:31.450Z",
+  "generatedAt": "2026-12-01T23:22:34.012Z",
   "statsToday": "2026-12-02",
   "scoringToday": "2026-12-02",
   "total": 1452,
   "relevant": 699,
-  "verifiedTotal": 660,
-  "amountTotal": 391,
-  "verifiedPct": 45,
+  "verifiedTotal": 720,
+  "amountTotal": 420,
+  "verifiedPct": 50,
   "sources": [
     {
       "source": "기업마당",
       "count": 1146,
-      "verified": 651,
-      "amount": 390
+      "verified": 711,
+      "amount": 419
     },
     {
       "source": "S2Bridge",
@@ -47,8 +47,8 @@
   ],
   "verdicts": {
     "바로 지원": 7,
-    "준비 후 지원": 103,
-    "모니터링": 587,
+    "준비 후 지원": 104,
+    "모니터링": 586,
     "비추천": 2
   },
   "deadline": {
