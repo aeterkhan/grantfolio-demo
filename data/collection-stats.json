@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:45:31.481Z",
+  "generatedAt": "2026-12-02T13:19:51.461Z",
   "statsToday": "2026-12-02",
   "scoringToday": "2026-12-02",
   "total": 1486,
@@ -7,6 +7,21 @@
   "verifiedTotal": 720,
   "amountTotal": 420,
   "verifiedPct": 48,
+  "poolCount": 1300,
+  "llmCoveragePct": 100,
+  "summaryOnlyPct": 57.7,
+  "pendingVerifyCount": 0,
+  "auditMeta": {
+    "date": "2026-12-02",
+    "sample": 30,
+    "confirmedFalsePositives": 3,
+    "confirmedFalsePositivePct": 10,
+    "ci95": [
+      3.5,
+      25.6
+    ],
+    "snapshot": "cbe773f"
+  },
   "sources": [
     {
       "source": "기업마당",
@@ -46,9 +61,9 @@
     }
   ],
   "verdicts": {
-    "바로 지원": 6,
-    "준비 후 지원": 54,
-    "모니터링": 653,
+    "바로 지원": 1,
+    "준비 후 지원": 55,
+    "모니터링": 657,
     "비추천": 3
   },
   "deadline": {
