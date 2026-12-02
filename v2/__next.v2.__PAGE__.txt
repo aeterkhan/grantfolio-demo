@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[74392,["/grantfolio-demo/_next/static/chunks/0k5ugltq8p0zh.js","/grantfolio-demo/_next/static/chunks/14mrh2-p_w84d.js","/grantfolio-demo/_next/static/chunks/2tdc75h7mrhzf.js","/grantfolio-demo/_next/static/chunks/0463xepxlbk7d.js","/grantfolio-demo/_next/static/chunks/172-5fop2k9kf.js"],"V2App"]
+3:I[97367,["/grantfolio-demo/_next/static/chunks/0k5ugltq8p0zh.js","/grantfolio-demo/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/grantfolio-demo/_next/static/chunks/2tdc75h7mrhzf.js","async":true}],["$","script","script-1",{"src":"/grantfolio-demo/_next/static/chunks/0463xepxlbk7d.js","async":true}],["$","script","script-2",{"src":"/grantfolio-demo/_next/static/chunks/172-5fop2k9kf.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"CyqN0ophmLIIT44pFCxfl"}
+5:null
