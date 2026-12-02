@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T13:37:19.309Z",
+  "generatedAt": "2026-12-02T14:46:06.838Z",
   "statsToday": "2026-12-02",
   "scoringToday": "2026-12-02",
-  "total": 1486,
-  "relevant": 716,
-  "verifiedTotal": 720,
+  "total": 1484,
+  "relevant": 715,
+  "verifiedTotal": 718,
   "amountTotal": 420,
   "verifiedPct": 48,
-  "poolCount": 1300,
+  "poolCount": 1298,
   "llmCoveragePct": 100,
-  "summaryOnlyPct": 57.7,
+  "summaryOnlyPct": 57.8,
   "pendingVerifyCount": 0,
   "auditMeta": {
     "date": "2026-12-02",
@@ -25,8 +25,8 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1168,
-      "verified": 711,
+      "count": 1166,
+      "verified": 709,
       "amount": 419
     },
     {
@@ -63,22 +63,22 @@
   "verdicts": {
     "바로 지원": 1,
     "준비 후 지원": 55,
-    "모니터링": 657,
+    "모니터링": 656,
     "비추천": 3
   },
   "deadline": {
     "active": 316,
     "soon7": 145,
     "expired": 186,
-    "undated": 839
+    "undated": 837
   },
   "kinds": {
-    "지원사업": 1324,
+    "지원사업": 1322,
     "행사": 162
   },
   "regions": {
     "전국/기관": 359,
-    "인천": 85,
+    "인천": 84,
     "대구": 53,
     "대전": 33,
     "서울": 117,
@@ -91,7 +91,7 @@
     "강원": 77,
     "충북": 53,
     "광주": 111,
-    "전북": 52,
+    "전북": 51,
     "부산": 53,
     "충남": 50,
     "경북": 77,
@@ -108,7 +108,7 @@
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
-    "경영": 396,
+    "경영": 394,
     "사업공고": 49,
     "콘텐츠": 2,
     "인력": 181,
