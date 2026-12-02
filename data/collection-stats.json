@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:43:50.157Z",
+  "generatedAt": "2026-12-02T16:05:45.192Z",
   "statsToday": "2026-12-03",
   "scoringToday": "2026-12-03",
   "total": 1466,
@@ -12,15 +12,15 @@
   "summaryOnlyPct": 57.4,
   "pendingVerifyCount": 0,
   "auditMeta": {
-    "date": "2026-12-02",
-    "sample": 30,
-    "confirmedFalsePositives": 3,
-    "confirmedFalsePositivePct": 10,
+    "date": "2026-12-03",
+    "sample": 38,
+    "confirmedFalsePositives": 0,
+    "confirmedFalsePositivePct": 0,
     "ci95": [
-      3.5,
-      25.6
+      0,
+      9.2
     ],
-    "snapshot": "cbe773f"
+    "snapshot": "67dbc01"
   },
   "sources": [
     {
@@ -62,8 +62,8 @@
   ],
   "verdicts": {
     "바로 지원": 0,
-    "준비 후 지원": 36,
-    "모니터링": 670,
+    "준비 후 지원": 28,
+    "모니터링": 678,
     "비추천": 3
   },
   "deadline": {
