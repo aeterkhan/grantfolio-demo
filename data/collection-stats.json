@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T16:33:34.675Z",
+  "generatedAt": "2026-12-03T02:51:11.378Z",
   "statsToday": "2026-12-03",
   "scoringToday": "2026-12-03",
   "total": 1466,
   "relevant": 709,
-  "verifiedTotal": 776,
-  "amountTotal": 449,
+  "verifiedTotal": 781,
+  "amountTotal": 429,
   "verifiedPct": 53,
   "poolCount": 1283,
   "llmCoveragePct": 100,
-  "summaryOnlyPct": 57.4,
+  "summaryOnlyPct": 56.7,
   "pendingVerifyCount": 0,
   "auditMeta": {
     "date": "2026-12-03",
@@ -26,8 +26,8 @@
     {
       "source": "기업마당",
       "count": 1156,
-      "verified": 768,
-      "amount": 448
+      "verified": 772,
+      "amount": 428
     },
     {
       "source": "S2Bridge",
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 3,
-      "verified": 0,
+      "verified": 1,
       "amount": 0
     },
     {
@@ -62,8 +62,8 @@
   ],
   "verdicts": {
     "바로 지원": 0,
-    "준비 후 지원": 28,
-    "모니터링": 679,
+    "준비 후 지원": 25,
+    "모니터링": 682,
     "비추천": 2
   },
   "deadline": {
