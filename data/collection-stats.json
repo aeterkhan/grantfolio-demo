@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T04:30:37.317Z",
+  "generatedAt": "2026-12-03T05:57:08.533Z",
   "statsToday": "2026-12-03",
   "scoringToday": "2026-12-03",
-  "total": 1466,
-  "relevant": 709,
-  "verifiedTotal": 840,
-  "amountTotal": 457,
-  "verifiedPct": 57,
-  "poolCount": 1283,
-  "llmCoveragePct": 100,
-  "summaryOnlyPct": 56.7,
-  "pendingVerifyCount": 0,
+  "total": 1489,
+  "relevant": 716,
+  "verifiedTotal": 1094,
+  "amountTotal": 602,
+  "verifiedPct": 73,
+  "poolCount": 1304,
+  "llmCoveragePct": 98.4,
+  "summaryOnlyPct": 55.3,
+  "pendingVerifyCount": 21,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1156,
-      "verified": 831,
-      "amount": 456
+      "count": 1175,
+      "verified": 1043,
+      "amount": 583
     },
     {
       "source": "S2Bridge",
@@ -37,65 +37,65 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 125,
-      "verified": 8,
-      "amount": 1
+      "count": 129,
+      "verified": 22,
+      "amount": 3
     },
     {
       "source": "CCEI",
       "count": 49,
-      "verified": 0,
-      "amount": 0
+      "verified": 25,
+      "amount": 16
     },
     {
       "source": "스타트업레시피",
       "count": 3,
-      "verified": 1,
+      "verified": 2,
       "amount": 0
     },
     {
       "source": "KOCCA",
       "count": 2,
-      "verified": 0,
+      "verified": 2,
       "amount": 0
     }
   ],
   "verdicts": {
-    "바로 지원": 0,
-    "준비 후 지원": 25,
-    "모니터링": 682,
-    "비추천": 2
+    "바로 지원": 3,
+    "준비 후 지원": 22,
+    "모니터링": 690,
+    "비추천": 1
   },
   "deadline": {
-    "active": 292,
-    "soon7": 154,
-    "expired": 183,
-    "undated": 837
+    "active": 304,
+    "soon7": 162,
+    "expired": 185,
+    "undated": 838
   },
   "kinds": {
-    "지원사업": 1312,
-    "행사": 154
+    "지원사업": 1331,
+    "행사": 158
   },
   "regions": {
-    "전국/기관": 358,
+    "전국/기관": 362,
     "인천": 84,
-    "대구": 52,
-    "대전": 32,
-    "서울": 115,
-    "제주": 41,
+    "대구": 53,
+    "대전": 33,
+    "서울": 117,
+    "제주": 42,
     "미상": 5,
     "울산": 51,
-    "경기": 144,
+    "경기": 145,
     "전남": 2,
     "세종": 15,
-    "강원": 75,
+    "강원": 76,
     "충북": 53,
-    "광주": 108,
+    "광주": 111,
     "전북": 51,
-    "부산": 51,
+    "부산": 52,
     "충남": 49,
-    "경북": 76,
-    "경남": 104
+    "경남": 110,
+    "경북": 78
   },
   "categories": {
     "기타": 37,
@@ -108,15 +108,15 @@
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
-    "경영": 391,
+    "경영": 399,
     "사업공고": 49,
     "콘텐츠": 2,
-    "인력": 177,
-    "창업": 77,
-    "내수": 69,
-    "수출": 136,
-    "기술": 201,
-    "금융": 224
+    "창업": 81,
+    "내수": 71,
+    "인력": 178,
+    "금융": 226,
+    "기술": 206,
+    "수출": 137
   },
   "soon": [
     {
