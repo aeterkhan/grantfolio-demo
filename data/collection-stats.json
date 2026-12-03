@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T02:51:11.378Z",
+  "generatedAt": "2026-12-03T04:30:37.317Z",
   "statsToday": "2026-12-03",
   "scoringToday": "2026-12-03",
   "total": 1466,
   "relevant": 709,
-  "verifiedTotal": 781,
-  "amountTotal": 429,
-  "verifiedPct": 53,
+  "verifiedTotal": 840,
+  "amountTotal": 457,
+  "verifiedPct": 57,
   "poolCount": 1283,
   "llmCoveragePct": 100,
   "summaryOnlyPct": 56.7,
@@ -26,8 +26,8 @@
     {
       "source": "기업마당",
       "count": 1156,
-      "verified": 772,
-      "amount": 428
+      "verified": 831,
+      "amount": 456
     },
     {
       "source": "S2Bridge",
