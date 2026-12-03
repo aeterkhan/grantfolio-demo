@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T05:57:08.533Z",
+  "generatedAt": "2026-12-03T06:46:24.061Z",
   "statsToday": "2026-12-03",
   "scoringToday": "2026-12-03",
-  "total": 1489,
+  "total": 1492,
   "relevant": 716,
   "verifiedTotal": 1094,
   "amountTotal": 602,
   "verifiedPct": 73,
-  "poolCount": 1304,
-  "llmCoveragePct": 98.4,
-  "summaryOnlyPct": 55.3,
-  "pendingVerifyCount": 21,
+  "poolCount": 1307,
+  "llmCoveragePct": 99.7,
+  "summaryOnlyPct": 49.9,
+  "pendingVerifyCount": 4,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -26,20 +26,20 @@
     {
       "source": "기업마당",
       "count": 1175,
-      "verified": 1043,
+      "verified": 1044,
       "amount": 583
+    },
+    {
+      "source": "기업마당-행사",
+      "count": 132,
+      "verified": 22,
+      "amount": 3
     },
     {
       "source": "S2Bridge",
       "count": 131,
       "verified": 0,
       "amount": 0
-    },
-    {
-      "source": "기업마당-행사",
-      "count": 129,
-      "verified": 22,
-      "amount": 3
     },
     {
       "source": "CCEI",
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 3,
-      "verified": 2,
+      "verified": 1,
       "amount": 0
     },
     {
@@ -62,29 +62,29 @@
   ],
   "verdicts": {
     "바로 지원": 3,
-    "준비 후 지원": 22,
-    "모니터링": 690,
+    "준비 후 지원": 20,
+    "모니터링": 692,
     "비추천": 1
   },
   "deadline": {
-    "active": 304,
-    "soon7": 162,
+    "active": 306,
+    "soon7": 164,
     "expired": 185,
-    "undated": 838
+    "undated": 837
   },
   "kinds": {
     "지원사업": 1331,
-    "행사": 158
+    "행사": 161
   },
   "regions": {
     "전국/기관": 362,
     "인천": 84,
     "대구": 53,
-    "대전": 33,
+    "대전": 34,
     "서울": 117,
-    "제주": 42,
+    "제주": 43,
     "미상": 5,
-    "울산": 51,
+    "울산": 52,
     "경기": 145,
     "전남": 2,
     "세종": 15,
@@ -108,7 +108,7 @@
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
-    "경영": 399,
+    "경영": 402,
     "사업공고": 49,
     "콘텐츠": 2,
     "창업": 81,
