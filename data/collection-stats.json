@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T20:56:23.255Z",
+  "generatedAt": "2026-12-04T05:39:42.038Z",
   "statsToday": "2026-12-04",
   "scoringToday": "2026-12-04",
-  "total": 1468,
-  "relevant": 701,
-  "verifiedTotal": 1120,
-  "amountTotal": 608,
+  "total": 1467,
+  "relevant": 699,
+  "verifiedTotal": 1118,
+  "amountTotal": 607,
   "verifiedPct": 76,
-  "poolCount": 1293,
+  "poolCount": 1292,
   "llmCoveragePct": 99.5,
   "summaryOnlyPct": 49.4,
   "pendingVerifyCount": 7,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1166,
-      "verified": 1053,
-      "amount": 587
+      "count": 1165,
+      "verified": 1052,
+      "amount": 586
     },
     {
       "source": "S2Bridge",
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 2,
+      "verified": 1,
       "amount": 0
     },
     {
@@ -63,17 +63,17 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 19,
-    "모니터링": 678,
+    "모니터링": 676,
     "비추천": 1
   },
   "deadline": {
-    "active": 247,
-    "soon7": 208,
+    "active": 248,
+    "soon7": 206,
     "expired": 175,
     "undated": 838
   },
   "kinds": {
-    "지원사업": 1323,
+    "지원사업": 1322,
     "행사": 145
   },
   "regions": {
@@ -95,7 +95,7 @@
     "부산": 52,
     "충남": 48,
     "경남": 109,
-    "경북": 78
+    "경북": 77
   },
   "categories": {
     "기타": 38,
@@ -112,7 +112,7 @@
     "콘텐츠": 2,
     "창업": 78,
     "내수": 69,
-    "인력": 175,
+    "인력": 174,
     "금융": 226,
     "경영": 393,
     "기술": 205,
