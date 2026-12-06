@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T13:56:34.096Z",
-  "statsToday": "2026-12-05",
-  "scoringToday": "2026-12-05",
-  "total": 1425,
-  "relevant": 692,
-  "verifiedTotal": 1094,
-  "amountTotal": 597,
+  "generatedAt": "2026-12-06T01:59:09.796Z",
+  "statsToday": "2026-12-06",
+  "scoringToday": "2026-12-06",
+  "total": 1416,
+  "relevant": 686,
+  "verifiedTotal": 1088,
+  "amountTotal": 595,
   "verifiedPct": 77,
-  "poolCount": 1250,
+  "poolCount": 1242,
   "llmCoveragePct": 98.4,
-  "summaryOnlyPct": 47.6,
+  "summaryOnlyPct": 47.7,
   "pendingVerifyCount": 20,
   "auditMeta": {
     "date": "2026-12-03",
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1131,
-      "verified": 1028,
-      "amount": 576
+      "count": 1124,
+      "verified": 1022,
+      "amount": 574
     },
     {
       "source": "S2Bridge",
@@ -37,7 +37,7 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 108,
+      "count": 106,
       "verified": 37,
       "amount": 5
     },
@@ -63,39 +63,39 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 18,
-    "모니터링": 670,
+    "모니터링": 664,
     "비추천": 1
   },
   "deadline": {
-    "active": 254,
-    "soon7": 158,
-    "expired": 175,
-    "undated": 838
+    "active": 251,
+    "soon7": 160,
+    "expired": 174,
+    "undated": 831
   },
   "kinds": {
-    "지원사업": 1288,
-    "행사": 137
+    "지원사업": 1281,
+    "행사": 135
   },
   "regions": {
-    "전국/기관": 353,
+    "전국/기관": 350,
     "인천": 84,
     "대구": 51,
     "대전": 33,
-    "서울": 109,
+    "서울": 107,
     "제주": 41,
     "미상": 6,
     "울산": 50,
     "경기": 134,
     "전남": 2,
     "세종": 15,
-    "강원": 71,
+    "강원": 70,
     "충북": 50,
     "광주": 100,
     "전북": 49,
     "부산": 50,
     "충남": 47,
-    "경북": 74,
-    "경남": 106
+    "경북": 73,
+    "경남": 104
   },
   "categories": {
     "기타": 38,
@@ -110,22 +110,15 @@
     "컨퍼런스": 6,
     "사업공고": 49,
     "콘텐츠": 2,
-    "경영": 381,
-    "기술": 200,
-    "수출": 122,
+    "경영": 378,
+    "기술": 196,
+    "수출": 121,
     "인력": 168,
     "창업": 74,
-    "내수": 63,
+    "내수": 62,
     "금융": 225
   },
   "soon": [
-    {
-      "title": "[전국] 2026년 대한민국지식재산대전 개최",
-      "source": "기업마당-행사",
-      "region": "서울",
-      "deadline": "2026-12-05",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069904"
-    },
     {
       "title": "[전북] 김제시 2026년 2차 수출사다리 지원사업 모집 공고",
       "source": "기업마당",
@@ -202,6 +195,13 @@
       "region": "경남",
       "deadline": "2026-12-07",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128056"
+    },
+    {
+      "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
+      "source": "기업마당",
+      "region": "광주",
+      "deadline": "2026-12-07",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053"
     }
   ]
 }
