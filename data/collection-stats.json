@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T01:59:09.796Z",
+  "generatedAt": "2026-12-06T14:05:18.606Z",
   "statsToday": "2026-12-06",
   "scoringToday": "2026-12-06",
-  "total": 1416,
-  "relevant": 686,
-  "verifiedTotal": 1088,
-  "amountTotal": 595,
+  "total": 1415,
+  "relevant": 685,
+  "verifiedTotal": 1087,
+  "amountTotal": 594,
   "verifiedPct": 77,
-  "poolCount": 1242,
+  "poolCount": 1241,
   "llmCoveragePct": 98.4,
   "summaryOnlyPct": 47.7,
   "pendingVerifyCount": 20,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1124,
-      "verified": 1022,
-      "amount": 574
+      "count": 1123,
+      "verified": 1021,
+      "amount": 573
     },
     {
       "source": "S2Bridge",
@@ -63,17 +63,17 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 18,
-    "모니터링": 664,
+    "모니터링": 663,
     "비추천": 1
   },
   "deadline": {
     "active": 251,
     "soon7": 160,
     "expired": 174,
-    "undated": 831
+    "undated": 830
   },
   "kinds": {
-    "지원사업": 1281,
+    "지원사업": 1280,
     "행사": 135
   },
   "regions": {
@@ -89,7 +89,7 @@
     "전남": 2,
     "세종": 15,
     "강원": 70,
-    "충북": 50,
+    "충북": 49,
     "광주": 100,
     "전북": 49,
     "부산": 50,
@@ -111,7 +111,7 @@
     "사업공고": 49,
     "콘텐츠": 2,
     "경영": 378,
-    "기술": 196,
+    "기술": 195,
     "수출": 121,
     "인력": 168,
     "창업": 74,
