@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T14:05:18.606Z",
-  "statsToday": "2026-12-06",
-  "scoringToday": "2026-12-06",
-  "total": 1415,
-  "relevant": 685,
-  "verifiedTotal": 1087,
-  "amountTotal": 594,
+  "generatedAt": "2026-12-07T02:11:29.281Z",
+  "statsToday": "2026-12-07",
+  "scoringToday": "2026-12-07",
+  "total": 1411,
+  "relevant": 683,
+  "verifiedTotal": 1083,
+  "amountTotal": 592,
   "verifiedPct": 77,
-  "poolCount": 1241,
+  "poolCount": 1236,
   "llmCoveragePct": 98.4,
-  "summaryOnlyPct": 47.7,
+  "summaryOnlyPct": 47.6,
   "pendingVerifyCount": 20,
   "auditMeta": {
     "date": "2026-12-03",
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1123,
-      "verified": 1021,
-      "amount": 573
+      "count": 1120,
+      "verified": 1018,
+      "amount": 572
     },
     {
       "source": "S2Bridge",
@@ -37,9 +37,9 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 106,
-      "verified": 37,
-      "amount": 5
+      "count": 105,
+      "verified": 36,
+      "amount": 4
     },
     {
       "source": "CCEI",
@@ -63,25 +63,25 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 18,
-    "모니터링": 663,
+    "모니터링": 661,
     "비추천": 1
   },
   "deadline": {
-    "active": 251,
-    "soon7": 160,
-    "expired": 174,
-    "undated": 830
+    "active": 237,
+    "soon7": 171,
+    "expired": 175,
+    "undated": 828
   },
   "kinds": {
-    "지원사업": 1280,
-    "행사": 135
+    "지원사업": 1277,
+    "행사": 134
   },
   "regions": {
-    "전국/기관": 350,
+    "전국/기관": 349,
     "인천": 84,
     "대구": 51,
     "대전": 33,
-    "서울": 107,
+    "서울": 106,
     "제주": 41,
     "미상": 6,
     "울산": 50,
@@ -92,9 +92,9 @@
     "충북": 49,
     "광주": 100,
     "전북": 49,
-    "부산": 50,
+    "부산": 49,
     "충남": 47,
-    "경북": 73,
+    "경북": 72,
     "경남": 104
   },
   "categories": {
@@ -110,36 +110,15 @@
     "컨퍼런스": 6,
     "사업공고": 49,
     "콘텐츠": 2,
-    "경영": 378,
+    "경영": 377,
     "기술": 195,
-    "수출": 121,
+    "수출": 119,
     "인력": 168,
-    "창업": 74,
+    "창업": 73,
     "내수": 62,
     "금융": 225
   },
   "soon": [
-    {
-      "title": "[전북] 김제시 2026년 2차 수출사다리 지원사업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-06",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128168"
-    },
-    {
-      "title": "[전국] 2026년 화성산업진흥원 로봇 분야 기술세미나 개최",
-      "source": "기업마당-행사",
-      "region": "경기",
-      "deadline": "2026-12-06",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069921"
-    },
-    {
-      "title": "[전국] 2026년 OASIS-1(지식재산권 소양 기초교육) 12기 참여자 모집 안내",
-      "source": "기업마당-행사",
-      "region": "서울",
-      "deadline": "2026-12-06",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069887"
-    },
     {
       "title": "[전북] 남원시 2026년 하반기 착한가격업소 지정 모집 2차 재공고",
       "source": "기업마당",
@@ -202,6 +181,27 @@
       "region": "광주",
       "deadline": "2026-12-07",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053"
+    },
+    {
+      "title": "[전남광주] 장흥군 2027년 청년어촌정착 지원사업 희망자 모집 공고",
+      "source": "기업마당",
+      "region": "광주",
+      "deadline": "2026-12-07",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128035"
+    },
+    {
+      "title": "[전남광주] 고흥군 2027년 청년어촌정착지원사업 대상자 모집 공고",
+      "source": "기업마당",
+      "region": "광주",
+      "deadline": "2026-12-07",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128034"
+    },
+    {
+      "title": "[제주] 2026년 4분기 노인고용촉진장려금 신청 공고",
+      "source": "기업마당",
+      "region": "제주",
+      "deadline": "2026-12-07",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128029"
     }
   ]
 }
