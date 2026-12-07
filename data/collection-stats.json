@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T02:11:29.281Z",
-  "statsToday": "2026-12-07",
-  "scoringToday": "2026-12-07",
-  "total": 1411,
-  "relevant": 683,
-  "verifiedTotal": 1083,
-  "amountTotal": 592,
+  "generatedAt": "2026-12-07T16:32:52.017Z",
+  "statsToday": "2026-12-08",
+  "scoringToday": "2026-12-08",
+  "total": 1403,
+  "relevant": 681,
+  "verifiedTotal": 1077,
+  "amountTotal": 589,
   "verifiedPct": 77,
-  "poolCount": 1236,
-  "llmCoveragePct": 98.4,
-  "summaryOnlyPct": 47.6,
-  "pendingVerifyCount": 20,
+  "poolCount": 1227,
+  "llmCoveragePct": 97.4,
+  "summaryOnlyPct": 46.7,
+  "pendingVerifyCount": 32,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1120,
-      "verified": 1018,
-      "amount": 572
+      "count": 1117,
+      "verified": 1012,
+      "amount": 569
     },
     {
       "source": "S2Bridge",
@@ -37,8 +37,8 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 105,
-      "verified": 36,
+      "count": 100,
+      "verified": 37,
       "amount": 4
     },
     {
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 2,
+      "verified": 1,
       "amount": 0
     },
     {
@@ -63,39 +63,39 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 18,
-    "모니터링": 661,
+    "모니터링": 659,
     "비추천": 1
   },
   "deadline": {
-    "active": 237,
-    "soon7": 171,
-    "expired": 175,
-    "undated": 828
+    "active": 231,
+    "soon7": 164,
+    "expired": 176,
+    "undated": 832
   },
   "kinds": {
-    "지원사업": 1277,
-    "행사": 134
+    "지원사업": 1274,
+    "행사": 129
   },
   "regions": {
-    "전국/기관": 349,
-    "인천": 84,
+    "전국/기관": 351,
+    "인천": 85,
     "대구": 51,
     "대전": 33,
     "서울": 106,
     "제주": 41,
     "미상": 6,
     "울산": 50,
-    "경기": 134,
+    "경기": 131,
     "전남": 2,
     "세종": 15,
     "강원": 70,
-    "충북": 49,
-    "광주": 100,
-    "전북": 49,
-    "부산": 49,
-    "충남": 47,
-    "경북": 72,
-    "경남": 104
+    "충북": 48,
+    "광주": 94,
+    "전북": 47,
+    "부산": 50,
+    "충남": 46,
+    "경북": 74,
+    "경남": 103
   },
   "categories": {
     "기타": 38,
@@ -110,98 +110,98 @@
     "컨퍼런스": 6,
     "사업공고": 49,
     "콘텐츠": 2,
-    "경영": 377,
     "기술": 195,
+    "인력": 167,
     "수출": 119,
-    "인력": 168,
-    "창업": 73,
+    "경영": 377,
+    "창업": 67,
     "내수": 62,
-    "금융": 225
+    "금융": 224
   },
   "soon": [
     {
-      "title": "[전북] 남원시 2026년 하반기 착한가격업소 지정 모집 2차 재공고",
-      "source": "기업마당",
-      "region": "전북",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128198"
+      "title": "10분 안에 설득하는 IR 피칭 자료 작성법 특강",
+      "source": "스타트업레시피",
+      "region": "미상",
+      "deadline": "2026-12-08",
+      "url": "https://startuprecipe.co.kr/announcement/5844011"
     },
     {
-      "title": "2027년 중국 광저우 국제치과전시회(DSC 2027) 수출컨소시엄 국고지원 참가기업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128171"
-    },
-    {
-      "title": "[경북] 구미시 2026년 12월 중소기업 시설자금 융자지원 계획 공고",
+      "title": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
       "source": "기업마당",
       "region": "경북",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128167"
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128259"
     },
     {
-      "title": "여주(인천)휴게소 청년창업매장 입점자 모집 공고",
+      "title": "2026년 전남광주 e-모빌리티 수출활성화 기업지원 기업지원 프로그램 지원대상 모집 재공고",
       "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128155"
+      "region": "광주",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128248"
     },
     {
-      "title": "[충남] 공주시 2027년 농산물 유통시설 현대화 지원사업 공고",
-      "source": "기업마당",
-      "region": "충남",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128110"
-    },
-    {
-      "title": "[전북] 군산시 2027년 청년 어촌정착지원 사업 지원대상자 모집 공고",
+      "title": "[전북] 2026년 2차 마을기업 사무장 지원사업 참여 사업장 모집 공고",
       "source": "기업마당",
       "region": "전북",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128105"
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128240"
     },
     {
-      "title": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
+      "title": "2027년 글로벌 의료기기 수출상담회 (Global Medical Equipment Plaza, GMEP 2027) 참가기업 모집 공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128064"
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128232"
     },
     {
-      "title": "[경남] 통영시 2027년 청년어촌정착지원사업 신청 공고",
+      "title": "[충남] 2027년 농사랑 설 명절 기획전 참여농가 및 경영체 모집 공고",
+      "source": "기업마당",
+      "region": "충남",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128182"
+    },
+    {
+      "title": "[부산] 남구 2027년 청년어촌정착지원 신청 수정 공고",
+      "source": "기업마당",
+      "region": "부산",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128133"
+    },
+    {
+      "title": "[경남] 진주시 농업기금 융자 특별지원 계획 공고",
       "source": "기업마당",
       "region": "경남",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128056"
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128121"
     },
     {
-      "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
+      "title": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
       "source": "기업마당",
-      "region": "광주",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053"
+      "region": "전국/기관",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128092"
     },
     {
-      "title": "[전남광주] 장흥군 2027년 청년어촌정착 지원사업 희망자 모집 공고",
+      "title": "[울산] 중구 2026년 4분기 공공기관 연관산업 기업유치 등 지원사업 공고",
       "source": "기업마당",
-      "region": "광주",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128035"
+      "region": "울산",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128012"
     },
     {
-      "title": "[전남광주] 고흥군 2027년 청년어촌정착지원사업 대상자 모집 공고",
+      "title": "[경기] 구리시 2026년 농산물유통사업 물류비 지원 신청 공고",
       "source": "기업마당",
-      "region": "광주",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128034"
+      "region": "경기",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128009"
     },
     {
-      "title": "[제주] 2026년 4분기 노인고용촉진장려금 신청 공고",
-      "source": "기업마당",
-      "region": "제주",
-      "deadline": "2026-12-07",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128029"
+      "title": "[대전] 2026년 제10회 대전혁신기술교류회 개최",
+      "source": "기업마당-행사",
+      "region": "대전",
+      "deadline": "2026-12-08",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069947"
     }
   ]
 }
