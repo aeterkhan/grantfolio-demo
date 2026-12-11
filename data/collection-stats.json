@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T20:27:32.345Z",
+  "generatedAt": "2026-12-11T10:46:17.851Z",
   "statsToday": "2026-12-11",
   "scoringToday": "2026-12-11",
-  "total": 1384,
-  "relevant": 684,
-  "verifiedTotal": 1066,
-  "amountTotal": 582,
+  "total": 1404,
+  "relevant": 698,
+  "verifiedTotal": 1082,
+  "amountTotal": 586,
   "verifiedPct": 77,
-  "poolCount": 1218,
-  "llmCoveragePct": 92.3,
-  "summaryOnlyPct": 44.5,
-  "pendingVerifyCount": 94,
+  "poolCount": 1237,
+  "llmCoveragePct": 90.6,
+  "summaryOnlyPct": 44.6,
+  "pendingVerifyCount": 116,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1118,
-      "verified": 1011,
-      "amount": 564
+      "count": 1134,
+      "verified": 1025,
+      "amount": 568
     },
     {
       "source": "S2Bridge",
@@ -37,7 +37,7 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 80,
+      "count": 84,
       "verified": 28,
       "amount": 2
     },
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 0,
+      "verified": 2,
       "amount": 0
     },
     {
@@ -62,40 +62,40 @@
   ],
   "verdicts": {
     "바로 지원": 3,
-    "준비 후 지원": 16,
-    "모니터링": 664,
+    "준비 후 지원": 15,
+    "모니터링": 679,
     "비추천": 1
   },
   "deadline": {
-    "active": 214,
-    "soon7": 173,
-    "expired": 166,
-    "undated": 831
+    "active": 224,
+    "soon7": 179,
+    "expired": 167,
+    "undated": 834
   },
   "kinds": {
-    "지원사업": 1275,
-    "행사": 109
+    "지원사업": 1291,
+    "행사": 113
   },
   "regions": {
-    "전국/기관": 356,
+    "전국/기관": 366,
     "인천": 87,
     "대구": 50,
     "대전": 34,
-    "서울": 105,
+    "서울": 106,
     "제주": 37,
     "미상": 6,
     "울산": 46,
-    "경기": 128,
+    "경기": 130,
     "전남": 2,
     "세종": 16,
-    "강원": 72,
+    "강원": 74,
     "충북": 47,
-    "광주": 94,
+    "광주": 95,
     "전북": 45,
     "부산": 51,
     "충남": 41,
-    "경남": 98,
-    "경북": 69
+    "경북": 70,
+    "경남": 101
   },
   "categories": {
     "기타": 39,
@@ -110,13 +110,13 @@
     "컨퍼런스": 6,
     "사업공고": 49,
     "콘텐츠": 2,
-    "창업": 65,
-    "수출": 123,
-    "기술": 190,
-    "경영": 368,
-    "내수": 64,
-    "인력": 160,
-    "금융": 221
+    "기술": 196,
+    "내수": 65,
+    "수출": 128,
+    "경영": 371,
+    "금융": 223,
+    "인력": 162,
+    "창업": 66
   },
   "soon": [
     {
