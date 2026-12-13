@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T08:57:34.347Z",
-  "statsToday": "2026-12-13",
-  "scoringToday": "2026-12-13",
-  "total": 1310,
-  "relevant": 657,
-  "verifiedTotal": 1005,
-  "amountTotal": 532,
+  "generatedAt": "2026-12-13T19:39:29.725Z",
+  "statsToday": "2026-12-14",
+  "scoringToday": "2026-12-14",
+  "total": 1307,
+  "relevant": 655,
+  "verifiedTotal": 1002,
+  "amountTotal": 530,
   "verifiedPct": 77,
-  "poolCount": 1151,
+  "poolCount": 1148,
   "llmCoveragePct": 90.7,
   "summaryOnlyPct": 42.5,
   "pendingVerifyCount": 107,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1053,
-      "verified": 952,
-      "amount": 515
+      "count": 1050,
+      "verified": 949,
+      "amount": 513
     },
     {
       "source": "S2Bridge",
@@ -63,21 +63,21 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 14,
-    "모니터링": 639,
+    "모니터링": 637,
     "비추천": 1
   },
   "deadline": {
-    "active": 221,
-    "soon7": 115,
+    "active": 214,
+    "soon7": 119,
     "expired": 159,
     "undated": 815
   },
   "kinds": {
-    "지원사업": 1209,
+    "지원사업": 1206,
     "행사": 101
   },
   "regions": {
-    "전국/기관": 350,
+    "전국/기관": 349,
     "인천": 83,
     "대구": 50,
     "대전": 31,
@@ -92,7 +92,7 @@
     "충북": 44,
     "광주": 90,
     "전북": 40,
-    "부산": 40,
+    "부산": 38,
     "충남": 38,
     "경북": 67,
     "경남": 95
@@ -110,36 +110,15 @@
     "컨퍼런스": 6,
     "사업공고": 48,
     "콘텐츠": 2,
-    "기술": 187,
+    "기술": 186,
     "내수": 63,
     "수출": 112,
-    "경영": 330,
+    "경영": 328,
     "금융": 217,
     "인력": 150,
     "창업": 59
   },
   "soon": [
-    {
-      "title": "[부산] 2026년 해운항만산업 우수기업 인증 및 지원 사업 역량강화 지원사업 모집 공고(정책연구 2차)",
-      "source": "기업마당",
-      "region": "부산",
-      "deadline": "2026-12-13",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128213"
-    },
-    {
-      "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-13",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128069"
-    },
-    {
-      "title": "[부산] 동백전 카드수수료 지원사업 수정 공고",
-      "source": "기업마당",
-      "region": "부산",
-      "deadline": "2026-12-13",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128037"
-    },
     {
       "title": "[경남] 함안군 2026년 신중년 내일이음 50+사업 참여기업 모집 수정 공고",
       "source": "기업마당",
@@ -202,6 +181,27 @@
       "region": "전국/기관",
       "deadline": "2026-12-14",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091"
+    },
+    {
+      "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075"
+    },
+    {
+      "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 수주전시 단체관(멀티쇼룸) 모집 공고",
+      "source": "기업마당",
+      "region": "서울",
+      "deadline": "2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127944"
+    },
+    {
+      "title": "[경남] 진주시 2026년 중소기업 단체 수출보험료 지원사업 추가 모집 공고",
+      "source": "기업마당",
+      "region": "경남",
+      "deadline": "2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127943"
     }
   ]
 }
