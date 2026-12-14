@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T09:18:02.556Z",
-  "statsToday": "2026-12-14",
-  "scoringToday": "2026-12-14",
-  "total": 1328,
-  "relevant": 665,
-  "verifiedTotal": 1019,
-  "amountTotal": 542,
+  "generatedAt": "2026-12-14T21:51:22.772Z",
+  "statsToday": "2026-12-15",
+  "scoringToday": "2026-12-15",
+  "total": 1311,
+  "relevant": 659,
+  "verifiedTotal": 1004,
+  "amountTotal": 539,
   "verifiedPct": 77,
-  "poolCount": 1169,
-  "llmCoveragePct": 89,
-  "summaryOnlyPct": 42.4,
-  "pendingVerifyCount": 129,
+  "poolCount": 1151,
+  "llmCoveragePct": 89.1,
+  "summaryOnlyPct": 41.8,
+  "pendingVerifyCount": 125,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1068,
-      "verified": 966,
-      "amount": 525
+      "count": 1054,
+      "verified": 952,
+      "amount": 522
     },
     {
       "source": "S2Bridge",
@@ -37,8 +37,8 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 75,
-      "verified": 25,
+      "count": 72,
+      "verified": 24,
       "amount": 2
     },
     {
@@ -63,38 +63,38 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 14,
-    "모니터링": 647,
+    "모니터링": 641,
     "비추천": 1
   },
   "deadline": {
-    "active": 229,
+    "active": 212,
     "soon7": 124,
-    "expired": 159,
-    "undated": 816
+    "expired": 160,
+    "undated": 815
   },
   "kinds": {
-    "지원사업": 1224,
-    "행사": 104
+    "지원사업": 1210,
+    "행사": 101
   },
   "regions": {
-    "전국/기관": 358,
+    "전국/기관": 354,
     "인천": 83,
     "대구": 49,
-    "대전": 32,
-    "서울": 100,
+    "대전": 31,
+    "서울": 96,
     "제주": 35,
     "미상": 6,
-    "경기": 120,
+    "경기": 119,
     "울산": 42,
     "전남": 2,
     "세종": 12,
-    "강원": 73,
+    "강원": 71,
     "충북": 45,
-    "광주": 90,
+    "광주": 89,
     "전북": 40,
-    "부산": 39,
+    "부산": 38,
     "충남": 39,
-    "경남": 96,
+    "경남": 93,
     "경북": 67
   },
   "categories": {
@@ -110,98 +110,98 @@
     "컨퍼런스": 6,
     "사업공고": 48,
     "콘텐츠": 2,
-    "창업": 60,
-    "인력": 153,
-    "경영": 338,
-    "기술": 190,
-    "내수": 65,
-    "수출": 113,
-    "금융": 217
+    "창업": 57,
+    "인력": 151,
+    "경영": 335,
+    "기술": 186,
+    "내수": 63,
+    "수출": 111,
+    "금융": 216
   },
   "soon": [
     {
-      "title": "[경남] 함안군 2026년 신중년 내일이음 50+사업 참여기업 모집 수정 공고",
-      "source": "기업마당",
-      "region": "경남",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128344"
-    },
-    {
-      "title": "[전남광주] 2026년 아태 AI 특화지구조성 올인원 AI 사업화지원(투자지원 및 해외수요처발굴지원 프로그램) 참여기업 추가모집 공고",
+      "title": "[전남광주] 순천시 2027년 지역서점 인증 신청 공고",
       "source": "기업마당",
       "region": "광주",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128317"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128337"
     },
     {
-      "title": "[서울] 강북구 착한가격업소 지정 신청 공고",
+      "title": "[서울] 2026년 판로지원 참여기업 상표권ㆍ유통계약 법률상담 지원사업 참여기업 모집 공고",
       "source": "기업마당",
       "region": "서울",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128252"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128315"
     },
     {
-      "title": "[경남] 2027년 프랑스 파리 복합소재 및 신소재 박람회 참가 지원사업 참가업체 모집 공고",
+      "title": "[강원] 2027년 강원형 장애인 직무개발 시범사업 기획 참여기업 모집 공고",
+      "source": "기업마당",
+      "region": "강원",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128314"
+    },
+    {
+      "title": "[전남광주] 완도군 2027년 특산품 해외시장개척단 모집 공고",
+      "source": "기업마당",
+      "region": "광주",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128306"
+    },
+    {
+      "title": "[전남광주] 완도군 2026년 농수산 수출 특화품목 직불금 지원사업 모집 공고",
+      "source": "기업마당",
+      "region": "광주",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128305"
+    },
+    {
+      "title": "[경남] 김해시 2026년 6차 중소기업 해외지사화 지원사업 참가기업 모집 공고",
       "source": "기업마당",
       "region": "경남",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128247"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128287"
     },
     {
-      "title": "[강원] 강릉시 2027년 청년어촌정착지원 사업 모집 공고",
-      "source": "기업마당",
-      "region": "강원",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128244"
-    },
-    {
-      "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국금형산업진흥회)",
+      "title": "MWC 2027 - 4YFN 한국 공동관 참가기업 모집 공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128210"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128269"
     },
     {
-      "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
-      "source": "기업마당",
-      "region": "부산",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135"
-    },
-    {
-      "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "source": "기업마당",
-      "region": "강원",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125"
-    },
-    {
-      "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091"
-    },
-    {
-      "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075"
-    },
-    {
-      "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 수주전시 단체관(멀티쇼룸) 모집 공고",
+      "title": "[서울] 2027년 1차 소상공인 민간아이돌봄서비스 이용 가구 모집 공고",
       "source": "기업마당",
       "region": "서울",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127944"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128264"
     },
     {
-      "title": "[경남] 진주시 2026년 중소기업 단체 수출보험료 지원사업 추가 모집 공고",
+      "title": "[제주] 서귀포시 2027년 1분기 서귀포in정 입점업체 공개모집 공고",
+      "source": "기업마당",
+      "region": "제주",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128250"
+    },
+    {
+      "title": "[대전] 2026년 4차 대덕특구 기업 애로해결 바우처 지원사업(이노폴리스캠퍼스 사업(원스톱 지원 센터 운영사업))",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128239"
+    },
+    {
+      "title": "[서울] 2027년 볼로냐 코스모프로프 전시회(CPBO 2027) 서울시 공동관 참가기업 모집 공고",
+      "source": "기업마당",
+      "region": "서울",
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128219"
+    },
+    {
+      "title": "2026년 하반기 하동군 단체 관광객 유치 인센티브 지원 연장 공고",
       "source": "기업마당",
       "region": "경남",
-      "deadline": "2026-12-14",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127943"
+      "deadline": "2026-12-15",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128180"
     }
   ]
 }
