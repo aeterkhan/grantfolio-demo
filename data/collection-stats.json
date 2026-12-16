@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T09:26:09.926Z",
-  "statsToday": "2026-12-16",
-  "scoringToday": "2026-12-16",
-  "total": 1346,
-  "relevant": 679,
-  "verifiedTotal": 1032,
-  "amountTotal": 552,
+  "generatedAt": "2026-12-16T15:43:52.924Z",
+  "statsToday": "2026-12-17",
+  "scoringToday": "2026-12-17",
+  "total": 1316,
+  "relevant": 670,
+  "verifiedTotal": 1013,
+  "amountTotal": 542,
   "verifiedPct": 77,
-  "poolCount": 1182,
-  "llmCoveragePct": 85.9,
-  "summaryOnlyPct": 41.5,
-  "pendingVerifyCount": 167,
+  "poolCount": 1155,
+  "llmCoveragePct": 86.5,
+  "summaryOnlyPct": 41.2,
+  "pendingVerifyCount": 156,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1085,
-      "verified": 981,
-      "amount": 534
+      "count": 1065,
+      "verified": 962,
+      "amount": 524
     },
     {
       "source": "S2Bridge",
@@ -37,7 +37,7 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 76,
+      "count": 66,
       "verified": 23,
       "amount": 2
     },
@@ -63,39 +63,39 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 662,
+    "모니터링": 653,
     "비추천": 1
   },
   "deadline": {
-    "active": 241,
+    "active": 224,
     "soon7": 121,
-    "expired": 164,
-    "undated": 820
+    "expired": 161,
+    "undated": 810
   },
   "kinds": {
-    "지원사업": 1241,
-    "행사": 105
+    "지원사업": 1221,
+    "행사": 95
   },
   "regions": {
-    "전국/기관": 375,
-    "인천": 83,
+    "전국/기관": 369,
+    "인천": 82,
     "대구": 50,
-    "대전": 31,
-    "서울": 95,
-    "제주": 34,
+    "대전": 29,
+    "서울": 93,
+    "제주": 32,
     "미상": 6,
-    "경기": 123,
+    "경기": 119,
     "울산": 40,
     "전남": 2,
     "세종": 13,
-    "강원": 71,
-    "충북": 48,
+    "강원": 70,
+    "충북": 45,
     "광주": 90,
     "전북": 43,
-    "부산": 38,
-    "충남": 43,
-    "경남": 94,
-    "경북": 67
+    "부산": 37,
+    "충남": 41,
+    "경남": 90,
+    "경북": 65
   },
   "categories": {
     "기타": 39,
@@ -110,98 +110,98 @@
     "컨퍼런스": 6,
     "사업공고": 48,
     "콘텐츠": 2,
-    "수출": 120,
+    "수출": 114,
     "내수": 64,
-    "경영": 342,
-    "인력": 154,
-    "기술": 199,
-    "금융": 217,
-    "창업": 58
+    "경영": 333,
+    "인력": 150,
+    "기술": 193,
+    "금융": 214,
+    "창업": 56
   },
   "soon": [
     {
-      "title": "[전북] 2026년 2차 지역기업 성장사다리 지원사업(수출새싹기업 지원사업) 수출물류비 지원 모집 공고",
+      "title": "[경북] 2026년 2차 수출기업 해외 규격 인증 지원사업 참가기업 추가 모집 공고",
       "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128360"
+      "region": "경북",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128342"
     },
     {
-      "title": "2027년 미국 라스베가스 국제방송장비전시회 (NAB 2027) 한국관 참가기업 모집 공고",
+      "title": "[울산] 2026년 지역기업 기술로드맵 수립 지원사업 참여기업 모집 공고",
       "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128346"
+      "region": "울산",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128334"
     },
     {
-      "title": "2026년 울산 남구 지역산업위기대응 맞춤형 지원사업(기술지도) 수혜기업 모집 상시 공고",
+      "title": "[전남광주] 광양시 2026년 3차 소규모 사업장 사물인터넷 측정기기 설치 지원사업 공고",
       "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128324"
+      "region": "광주",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128243"
     },
     {
-      "title": "[강원] 화천군 2027년 유기농업자재 지원사업 신청 연장 공고",
+      "title": "[전남광주] 진도군 2027년 해양수산사업 모집 공고",
       "source": "기업마당",
-      "region": "강원",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128309"
+      "region": "광주",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128163"
     },
     {
-      "title": "[충남] 2026년 프랜차이즈 가맹 소상공인 법률 지원사업 모집 공고",
+      "title": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
       "source": "기업마당",
-      "region": "충남",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128298"
+      "region": "대구",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965"
     },
     {
-      "title": "[인천] 강화군 2027년 청년어촌정착 지원사업 신청 공고",
-      "source": "기업마당",
-      "region": "인천",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128238"
-    },
-    {
-      "title": "[제주] 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "source": "기업마당",
-      "region": "제주",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128203"
-    },
-    {
-      "title": "[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고",
+      "title": "[경남] 진주시 2027년 유기농업자재 지원사업 신청 공고",
       "source": "기업마당",
       "region": "경남",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128172"
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127653"
     },
     {
-      "title": "2027년 농촌진흥청 국립원예특작과학원 산업체 협력연구 참여기업 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128027"
-    },
-    {
-      "title": "2026년 진주시 단체관광객 유치 인센티브 지원계획 연장 공고",
-      "source": "기업마당",
-      "region": "경남",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127583"
-    },
-    {
-      "title": "[충북] 청주시 4대보험 핵심실무 및 노무이슈 교육 참가자 모집",
+      "title": "[강원] 디지털 실무혁신을 위한 생성형 도구 활용 9차 교육 안내(기업 직무별 생성형 AI 활용 전략)",
       "source": "기업마당-행사",
-      "region": "충북",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069985"
+      "region": "강원",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069977"
     },
     {
-      "title": "[경기] 용인시 2027년 중소 제조기업 대상 스마트 제조혁신 지원사업 설명회 개최",
+      "title": "[전국] 2026년 극지 데이터 융합 스케일업 최종 데모데이 참관객 모집",
+      "source": "기업마당-행사",
+      "region": "부산",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069972"
+    },
+    {
+      "title": "[경기] 2026년 반도체 인재 포럼 공유대학 성과공유회 개최 안내",
       "source": "기업마당-행사",
       "region": "경기",
-      "deadline": "2026-12-16",
-      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069974"
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069964"
+    },
+    {
+      "title": "[전국] GROW INTO FASHION 세미나 개최 안내",
+      "source": "기업마당-행사",
+      "region": "서울",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069962"
+    },
+    {
+      "title": "[서울] 2026년 서울형 R&D 성과공유회 및 2027년 서울형 R&D 추진계획 사전 안내",
+      "source": "기업마당-행사",
+      "region": "서울",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069953"
+    },
+    {
+      "title": "[전국] 생성형 AI 실무 활용 교육 2차 심화과정 안내",
+      "source": "기업마당-행사",
+      "region": "경기",
+      "deadline": "2026-12-17",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069935"
     }
   ]
 }
