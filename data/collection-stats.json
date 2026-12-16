@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T00:51:48.511Z",
+  "generatedAt": "2026-12-16T09:26:09.926Z",
   "statsToday": "2026-12-16",
   "scoringToday": "2026-12-16",
-  "total": 1323,
-  "relevant": 667,
-  "verifiedTotal": 1016,
-  "amountTotal": 547,
+  "total": 1346,
+  "relevant": 679,
+  "verifiedTotal": 1032,
+  "amountTotal": 552,
   "verifiedPct": 77,
-  "poolCount": 1159,
-  "llmCoveragePct": 87.6,
+  "poolCount": 1182,
+  "llmCoveragePct": 85.9,
   "summaryOnlyPct": 41.5,
-  "pendingVerifyCount": 144,
+  "pendingVerifyCount": 167,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1065,
-      "verified": 964,
-      "amount": 529
+      "count": 1085,
+      "verified": 981,
+      "amount": 534
     },
     {
       "source": "S2Bridge",
@@ -37,7 +37,7 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 73,
+      "count": 76,
       "verified": 23,
       "amount": 2
     },
@@ -50,7 +50,7 @@
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 3,
+      "verified": 2,
       "amount": 1
     },
     {
@@ -63,42 +63,42 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 650,
+    "모니터링": 662,
     "비추천": 1
   },
   "deadline": {
-    "active": 227,
-    "soon7": 115,
+    "active": 241,
+    "soon7": 121,
     "expired": 164,
-    "undated": 817
+    "undated": 820
   },
   "kinds": {
-    "지원사업": 1221,
-    "행사": 102
+    "지원사업": 1241,
+    "행사": 105
   },
   "regions": {
-    "전국/기관": 365,
+    "전국/기관": 375,
     "인천": 83,
-    "대구": 49,
+    "대구": 50,
     "대전": 31,
-    "서울": 94,
+    "서울": 95,
     "제주": 34,
     "미상": 6,
-    "경기": 120,
-    "울산": 41,
+    "경기": 123,
+    "울산": 40,
     "전남": 2,
-    "세종": 12,
+    "세종": 13,
     "강원": 71,
     "충북": 48,
-    "광주": 88,
-    "전북": 41,
+    "광주": 90,
+    "전북": 43,
     "부산": 38,
-    "충남": 42,
-    "경남": 91,
+    "충남": 43,
+    "경남": 94,
     "경북": 67
   },
   "categories": {
-    "기타": 38,
+    "기타": 39,
     "네트워킹": 18,
     "IR데모데이": 6,
     "액셀러레이팅": 8,
@@ -110,22 +110,15 @@
     "컨퍼런스": 6,
     "사업공고": 48,
     "콘텐츠": 2,
-    "경영": 335,
-    "수출": 111,
-    "창업": 58,
-    "기술": 197,
-    "인력": 153,
-    "내수": 62,
-    "금융": 216
+    "수출": 120,
+    "내수": 64,
+    "경영": 342,
+    "인력": 154,
+    "기술": 199,
+    "금융": 217,
+    "창업": 58
   },
   "soon": [
-    {
-      "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
-      "source": "스타트업레시피",
-      "region": "미상",
-      "deadline": "2026-12-16",
-      "url": "https://startuprecipe.co.kr/announcement/5844589"
-    },
     {
       "title": "[전북] 2026년 2차 지역기업 성장사다리 지원사업(수출새싹기업 지원사업) 수출물류비 지원 모집 공고",
       "source": "기업마당",
@@ -202,6 +195,13 @@
       "region": "충북",
       "deadline": "2026-12-16",
       "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069985"
+    },
+    {
+      "title": "[경기] 용인시 2027년 중소 제조기업 대상 스마트 제조혁신 지원사업 설명회 개최",
+      "source": "기업마당-행사",
+      "region": "경기",
+      "deadline": "2026-12-16",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069974"
     }
   ]
 }
