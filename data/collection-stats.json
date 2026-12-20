@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T10:25:17.558Z",
-  "statsToday": "2026-12-19",
-  "scoringToday": "2026-12-19",
-  "total": 1282,
-  "relevant": 659,
-  "verifiedTotal": 997,
-  "amountTotal": 539,
+  "generatedAt": "2026-12-20T10:31:46.340Z",
+  "statsToday": "2026-12-20",
+  "scoringToday": "2026-12-20",
+  "total": 1275,
+  "relevant": 658,
+  "verifiedTotal": 990,
+  "amountTotal": 532,
   "verifiedPct": 78,
-  "poolCount": 1131,
-  "llmCoveragePct": 85.5,
-  "summaryOnlyPct": 40.2,
+  "poolCount": 1124,
+  "llmCoveragePct": 85.4,
+  "summaryOnlyPct": 40.3,
   "pendingVerifyCount": 164,
   "auditMeta": {
     "date": "2026-12-03",
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1045,
-      "verified": 946,
-      "amount": 521
+      "count": 1038,
+      "verified": 939,
+      "amount": 514
     },
     {
       "source": "S2Bridge",
@@ -63,38 +63,38 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 642,
+    "모니터링": 641,
     "비추천": 1
   },
   "deadline": {
-    "active": 248,
-    "soon7": 69,
+    "active": 245,
+    "soon7": 72,
     "expired": 151,
-    "undated": 814
+    "undated": 807
   },
   "kinds": {
-    "지원사업": 1201,
+    "지원사업": 1194,
     "행사": 81
   },
   "regions": {
     "전국/기관": 364,
-    "인천": 83,
+    "인천": 79,
     "대구": 51,
     "대전": 31,
     "서울": 85,
-    "제주": 31,
+    "제주": 30,
     "미상": 6,
     "경기": 120,
     "울산": 38,
     "전남": 2,
     "세종": 12,
     "강원": 69,
-    "충북": 45,
+    "충북": 44,
     "광주": 83,
     "전북": 39,
     "부산": 34,
     "충남": 42,
-    "경남": 84,
+    "경남": 83,
     "경북": 63
   },
   "categories": {
@@ -112,10 +112,10 @@
     "콘텐츠": 2,
     "내수": 62,
     "기술": 189,
-    "경영": 321,
-    "수출": 111,
+    "경영": 319,
+    "수출": 110,
     "인력": 146,
-    "금융": 212,
+    "금융": 208,
     "창업": 49
   },
   "soon": [
