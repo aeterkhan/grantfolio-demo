@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T10:31:46.340Z",
-  "statsToday": "2026-12-20",
-  "scoringToday": "2026-12-20",
-  "total": 1275,
-  "relevant": 658,
-  "verifiedTotal": 990,
-  "amountTotal": 532,
+  "generatedAt": "2026-12-21T00:02:03.338Z",
+  "statsToday": "2026-12-21",
+  "scoringToday": "2026-12-21",
+  "total": 1273,
+  "relevant": 657,
+  "verifiedTotal": 988,
+  "amountTotal": 530,
   "verifiedPct": 78,
-  "poolCount": 1124,
-  "llmCoveragePct": 85.4,
+  "poolCount": 1122,
+  "llmCoveragePct": 85.5,
   "summaryOnlyPct": 40.3,
-  "pendingVerifyCount": 164,
+  "pendingVerifyCount": 163,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1038,
-      "verified": 939,
-      "amount": 514
+      "count": 1036,
+      "verified": 937,
+      "amount": 512
     },
     {
       "source": "S2Bridge",
@@ -63,26 +63,26 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 641,
+    "모니터링": 640,
     "비추천": 1
   },
   "deadline": {
-    "active": 245,
-    "soon7": 72,
+    "active": 227,
+    "soon7": 88,
     "expired": 151,
     "undated": 807
   },
   "kinds": {
-    "지원사업": 1194,
+    "지원사업": 1192,
     "행사": 81
   },
   "regions": {
-    "전국/기관": 364,
+    "전국/기관": 363,
     "인천": 79,
     "대구": 51,
     "대전": 31,
     "서울": 85,
-    "제주": 30,
+    "제주": 29,
     "미상": 6,
     "경기": 120,
     "울산": 38,
@@ -113,26 +113,12 @@
     "내수": 62,
     "기술": 189,
     "경영": 319,
-    "수출": 110,
-    "인력": 146,
+    "수출": 109,
+    "인력": 145,
     "금융": 208,
     "창업": 49
   },
   "soon": [
-    {
-      "title": "2027년 해외공동물류센터 사업 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-20",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128352"
-    },
-    {
-      "title": "[제주] 서귀포시 2026년 소상공인 출산급여 지원사업 공고",
-      "source": "기업마당",
-      "region": "제주",
-      "deadline": "2026-12-20",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126296"
-    },
     {
       "title": "[전남광주] 진도군 2027년 청정 농수산물 TV홈쇼핑 방송 판매 지원사업 신청 모집 공고",
       "source": "기업마당",
@@ -202,6 +188,20 @@
       "region": "전국/기관",
       "deadline": "2026-12-21",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127812"
+    },
+    {
+      "title": "[경기] 구리시 2026년 3차 중소기업 온라인 플랫폼 지원사업 마케팅 교육 안내",
+      "source": "기업마당-행사",
+      "region": "경기",
+      "deadline": "2026-12-21",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069987"
+    },
+    {
+      "title": "[전국] 2026년 내수기업 수출기업화 성과공유회",
+      "source": "기업마당-행사",
+      "region": "서울",
+      "deadline": "2026-12-21",
+      "url": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C127/AX/210/view.do?eventInfoId=EVEN_000000000069984"
     }
   ]
 }
