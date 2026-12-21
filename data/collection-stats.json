@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T00:02:03.338Z",
+  "generatedAt": "2026-12-21T12:31:04.686Z",
   "statsToday": "2026-12-21",
   "scoringToday": "2026-12-21",
-  "total": 1273,
-  "relevant": 657,
-  "verifiedTotal": 988,
-  "amountTotal": 530,
+  "total": 1302,
+  "relevant": 674,
+  "verifiedTotal": 1015,
+  "amountTotal": 544,
   "verifiedPct": 78,
-  "poolCount": 1122,
-  "llmCoveragePct": 85.5,
+  "poolCount": 1150,
+  "llmCoveragePct": 83.4,
   "summaryOnlyPct": 40.3,
-  "pendingVerifyCount": 163,
+  "pendingVerifyCount": 191,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1036,
-      "verified": 937,
-      "amount": 512
+      "count": 1063,
+      "verified": 963,
+      "amount": 527
     },
     {
       "source": "S2Bridge",
@@ -37,8 +37,8 @@
     },
     {
       "source": "기업마당-행사",
-      "count": 52,
-      "verified": 21,
+      "count": 54,
+      "verified": 22,
       "amount": 2
     },
     {
@@ -51,7 +51,7 @@
       "source": "스타트업레시피",
       "count": 4,
       "verified": 4,
-      "amount": 1
+      "amount": 0
     },
     {
       "source": "KOCCA",
@@ -63,39 +63,39 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 640,
+    "모니터링": 657,
     "비추천": 1
   },
   "deadline": {
-    "active": 227,
-    "soon7": 88,
-    "expired": 151,
-    "undated": 807
+    "active": 251,
+    "soon7": 91,
+    "expired": 152,
+    "undated": 808
   },
   "kinds": {
-    "지원사업": 1192,
-    "행사": 81
+    "지원사업": 1219,
+    "행사": 83
   },
   "regions": {
-    "전국/기관": 363,
+    "전국/기관": 378,
     "인천": 79,
     "대구": 51,
     "대전": 31,
-    "서울": 85,
-    "제주": 29,
+    "서울": 88,
+    "제주": 31,
     "미상": 6,
     "경기": 120,
     "울산": 38,
     "전남": 2,
-    "세종": 12,
-    "강원": 69,
+    "세종": 13,
+    "강원": 70,
     "충북": 44,
     "광주": 83,
     "전북": 39,
-    "부산": 34,
+    "부산": 37,
     "충남": 42,
-    "경남": 83,
-    "경북": 63
+    "경남": 86,
+    "경북": 64
   },
   "categories": {
     "기타": 39,
@@ -110,13 +110,13 @@
     "컨퍼런스": 6,
     "사업공고": 48,
     "콘텐츠": 2,
-    "내수": 62,
-    "기술": 189,
-    "경영": 319,
-    "수출": 109,
-    "인력": 145,
-    "금융": 208,
-    "창업": 49
+    "경영": 327,
+    "창업": 50,
+    "기술": 199,
+    "수출": 116,
+    "내수": 63,
+    "인력": 147,
+    "금융": 208
   },
   "soon": [
     {
