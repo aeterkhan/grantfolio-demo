@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T00:53:43.323Z",
+  "generatedAt": "2026-12-23T11:58:01.979Z",
   "statsToday": "2026-12-23",
   "scoringToday": "2026-12-23",
-  "total": 1276,
-  "relevant": 666,
-  "verifiedTotal": 997,
-  "amountTotal": 538,
+  "total": 1295,
+  "relevant": 675,
+  "verifiedTotal": 1012,
+  "amountTotal": 548,
   "verifiedPct": 78,
-  "poolCount": 1125,
-  "llmCoveragePct": 83.5,
-  "summaryOnlyPct": 39.5,
-  "pendingVerifyCount": 186,
+  "poolCount": 1143,
+  "llmCoveragePct": 82.1,
+  "summaryOnlyPct": 39.4,
+  "pendingVerifyCount": 205,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1044,
-      "verified": 944,
-      "amount": 521
+      "count": 1060,
+      "verified": 959,
+      "amount": 530
     },
     {
       "source": "S2Bridge",
@@ -37,20 +37,20 @@
     },
     {
       "source": "CCEI",
-      "count": 48,
-      "verified": 24,
-      "amount": 15
+      "count": 49,
+      "verified": 25,
+      "amount": 16
     },
     {
       "source": "기업마당-행사",
-      "count": 45,
-      "verified": 21,
+      "count": 47,
+      "verified": 22,
       "amount": 2
     },
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 4,
+      "verified": 2,
       "amount": 0
     },
     {
@@ -63,37 +63,37 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 649,
+    "모니터링": 658,
     "비추천": 1
   },
   "deadline": {
-    "active": 252,
-    "soon7": 68,
-    "expired": 151,
-    "undated": 805
+    "active": 263,
+    "soon7": 70,
+    "expired": 152,
+    "undated": 810
   },
   "kinds": {
-    "지원사업": 1202,
-    "행사": 74
+    "지원사업": 1219,
+    "행사": 76
   },
   "regions": {
-    "전국/기관": 378,
+    "전국/기관": 387,
     "인천": 79,
-    "대구": 54,
+    "대구": 55,
     "대전": 31,
     "서울": 81,
     "제주": 30,
     "미상": 8,
-    "경기": 117,
-    "울산": 37,
+    "울산": 38,
+    "경기": 119,
     "전남": 2,
     "세종": 13,
-    "강원": 69,
+    "강원": 71,
     "충북": 42,
-    "광주": 81,
+    "광주": 84,
     "전북": 39,
     "부산": 36,
-    "충남": 40,
+    "충남": 41,
     "경남": 75,
     "경북": 64
   },
@@ -108,14 +108,14 @@
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
-    "사업공고": 48,
+    "사업공고": 49,
     "콘텐츠": 4,
-    "수출": 114,
-    "금융": 208,
-    "경영": 311,
-    "기술": 200,
-    "인력": 151,
-    "창업": 36,
+    "인력": 154,
+    "금융": 211,
+    "경영": 315,
+    "기술": 203,
+    "수출": 118,
+    "창업": 37,
     "내수": 62
   },
   "soon": [
@@ -190,18 +190,18 @@
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233"
     },
     {
-      "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
-      "source": "스타트업레시피",
-      "region": "미상",
-      "deadline": "2026-12-24",
-      "url": "https://startuprecipe.co.kr/announcement/5845802"
-    },
-    {
       "title": "[제주] 푸드테크 기반 기업 맞춤형 기술지원 프로그램 수혜기업 모집 공고",
       "source": "기업마당",
       "region": "제주",
       "deadline": "2026-12-24",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128480"
+    },
+    {
+      "title": "[경북] 2026년 4차 사회연대경제 청년 일경험 시범사업 참여기업 모집 공고",
+      "source": "기업마당",
+      "region": "경북",
+      "deadline": "2026-12-24",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128467"
     }
   ]
 }
