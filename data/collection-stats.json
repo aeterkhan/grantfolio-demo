@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T11:53:35.769Z",
-  "statsToday": "2026-12-25",
-  "scoringToday": "2026-12-25",
-  "total": 1280,
-  "relevant": 667,
-  "verifiedTotal": 1000,
-  "amountTotal": 541,
+  "generatedAt": "2026-12-26T00:46:10.956Z",
+  "statsToday": "2026-12-26",
+  "scoringToday": "2026-12-26",
+  "total": 1273,
+  "relevant": 664,
+  "verifiedTotal": 994,
+  "amountTotal": 539,
   "verifiedPct": 78,
-  "poolCount": 1130,
-  "llmCoveragePct": 82.3,
-  "summaryOnlyPct": 39.2,
-  "pendingVerifyCount": 200,
+  "poolCount": 1123,
+  "llmCoveragePct": 82.4,
+  "summaryOnlyPct": 39,
+  "pendingVerifyCount": 198,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -25,9 +25,9 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1045,
-      "verified": 945,
-      "amount": 523
+      "count": 1040,
+      "verified": 941,
+      "amount": 521
     },
     {
       "source": "S2Bridge",
@@ -48,57 +48,57 @@
       "amount": 2
     },
     {
-      "source": "스타트업레시피",
-      "count": 4,
-      "verified": 3,
-      "amount": 0
-    },
-    {
       "source": "KOCCA",
       "count": 4,
       "verified": 4,
+      "amount": 0
+    },
+    {
+      "source": "스타트업레시피",
+      "count": 2,
+      "verified": 1,
       "amount": 0
     }
   ],
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 650,
+    "모니터링": 647,
     "비추천": 1
   },
   "deadline": {
-    "active": 133,
-    "soon7": 187,
+    "active": 132,
+    "soon7": 183,
     "expired": 150,
-    "undated": 810
+    "undated": 808
   },
   "kinds": {
-    "지원사업": 1205,
+    "지원사업": 1198,
     "행사": 75
   },
   "regions": {
-    "전국/기관": 387,
+    "전국/기관": 385,
     "인천": 77,
     "대구": 53,
     "대전": 30,
     "서울": 82,
     "제주": 29,
-    "미상": 8,
+    "미상": 6,
     "강원": 70,
     "울산": 37,
     "경기": 118,
     "전남": 2,
     "세종": 13,
-    "충북": 39,
-    "광주": 85,
+    "충북": 38,
+    "광주": 84,
     "전북": 40,
-    "부산": 34,
+    "부산": 33,
     "충남": 39,
     "경남": 74,
     "경북": 63
   },
   "categories": {
-    "기타": 39,
+    "기타": 36,
     "네트워킹": 18,
     "IR데모데이": 6,
     "액셀러레이팅": 8,
@@ -110,36 +110,15 @@
     "컨퍼런스": 6,
     "사업공고": 50,
     "콘텐츠": 4,
-    "기술": 203,
+    "기술": 201,
     "수출": 120,
     "창업": 37,
-    "경영": 306,
+    "경영": 304,
     "인력": 148,
     "금융": 211,
     "내수": 59
   },
   "soon": [
-    {
-      "title": "[충북] 2026년 AX 수준진단ㆍ컨설팅 수요기업 수시 모집 공고",
-      "source": "기업마당",
-      "region": "충북",
-      "deadline": "2026-12-25",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206"
-    },
-    {
-      "title": "2027년 자동차ㆍ조선산업 발전 유공(자동차산업) 포상 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-25",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127806"
-    },
-    {
-      "title": "2027년 한국표준과학연구원(KRISS) 기술홈닥터 지원사업 참여기업 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-25",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126930"
-    },
     {
       "title": "2026년 베트남 호치민ㆍ하노이 K-뷰티 상담회 수출컨소시엄 참여기업 모집 공고(전북해외통상거점센터(베트남))",
       "source": "기업마당",
@@ -202,6 +181,27 @@
       "region": "전국/기관",
       "deadline": "2026-12-28",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454"
+    },
+    {
+      "title": "2027년 WHX(World Health Expo) Dubai 부스 참여 기업 모집 공고",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-12-28",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435"
+    },
+    {
+      "title": "[세종] 2027년 (예비)마을기업 모집 공고",
+      "source": "기업마당",
+      "region": "세종",
+      "deadline": "2026-12-28",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427"
+    },
+    {
+      "title": "2027년 태국 방콕 호레카 전시회 (THAIFEX-HOREC Asia) 한국관 참가 모집 공고",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-12-28",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128407"
     }
   ]
 }

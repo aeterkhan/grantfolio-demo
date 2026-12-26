@@ -201,5 +201,12 @@
     "relevant": 667,
     "verified": 1000,
     "verifiedPct": 78
+  },
+  {
+    "date": "2026-12-26",
+    "total": 1273,
+    "relevant": 664,
+    "verified": 994,
+    "verifiedPct": 78
   }
 ]
