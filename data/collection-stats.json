@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T00:46:10.956Z",
+  "generatedAt": "2026-12-26T03:06:43.545Z",
   "statsToday": "2026-12-26",
   "scoringToday": "2026-12-26",
-  "total": 1273,
-  "relevant": 664,
-  "verifiedTotal": 994,
+  "total": 2158,
+  "relevant": 1235,
+  "verifiedTotal": 996,
   "amountTotal": 539,
-  "verifiedPct": 78,
-  "poolCount": 1123,
-  "llmCoveragePct": 82.4,
+  "verifiedPct": 46,
+  "poolCount": 1754,
+  "llmCoveragePct": 52.7,
   "summaryOnlyPct": 39,
-  "pendingVerifyCount": 198,
+  "pendingVerifyCount": 829,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -28,6 +28,18 @@
       "count": 1040,
       "verified": 941,
       "amount": 521
+    },
+    {
+      "source": "K-Startup",
+      "count": 596,
+      "verified": 0,
+      "amount": 0
+    },
+    {
+      "source": "보조금24",
+      "count": 287,
+      "verified": 0,
+      "amount": 0
     },
     {
       "source": "S2Bridge",
@@ -48,62 +60,62 @@
       "amount": 2
     },
     {
-      "source": "KOCCA",
+      "source": "스타트업레시피",
       "count": 4,
-      "verified": 4,
+      "verified": 3,
       "amount": 0
     },
     {
-      "source": "스타트업레시피",
-      "count": 2,
-      "verified": 1,
+      "source": "KOCCA",
+      "count": 4,
+      "verified": 4,
       "amount": 0
     }
   ],
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 647,
+    "모니터링": 1218,
     "비추천": 1
   },
   "deadline": {
-    "active": 132,
-    "soon7": 183,
-    "expired": 150,
-    "undated": 808
+    "active": 154,
+    "soon7": 214,
+    "expired": 404,
+    "undated": 1386
   },
   "kinds": {
-    "지원사업": 1198,
+    "지원사업": 2083,
     "행사": 75
   },
   "regions": {
-    "전국/기관": 385,
-    "인천": 77,
-    "대구": 53,
-    "대전": 30,
-    "서울": 82,
-    "제주": 29,
-    "미상": 6,
-    "강원": 70,
+    "전국/기관": 817,
+    "인천": 82,
+    "대구": 58,
+    "대전": 34,
+    "서울": 152,
+    "제주": 31,
+    "미상": 308,
+    "강원": 76,
     "울산": 37,
-    "경기": 118,
+    "경기": 143,
     "전남": 2,
-    "세종": 13,
-    "충북": 38,
-    "광주": 84,
-    "전북": 40,
-    "부산": 33,
-    "충남": 39,
-    "경남": 74,
-    "경북": 63
+    "세종": 14,
+    "충북": 45,
+    "광주": 86,
+    "전북": 43,
+    "부산": 41,
+    "충남": 49,
+    "경남": 75,
+    "경북": 65
   },
   "categories": {
-    "기타": 36,
+    "기타": 338,
     "네트워킹": 18,
     "IR데모데이": 6,
     "액셀러레이팅": 8,
     "오픈이노베이션": 17,
-    "글로벌": 12,
+    "글로벌": 18,
     "보육": 26,
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
@@ -114,9 +126,25 @@
     "수출": 120,
     "창업": 37,
     "경영": 304,
-    "인력": 148,
+    "인력": 149,
     "금융": 211,
-    "내수": 59
+    "내수": 59,
+    "사업화": 50,
+    "창업교육": 29,
+    "행사ㆍ네트워크": 54,
+    "시설ㆍ공간ㆍ보육": 97,
+    "멘토링ㆍ컨설팅ㆍ교육": 56,
+    "판로ㆍ해외진출": 1,
+    "정책자금": 2,
+    "농림축산어업": 47,
+    "고용·창업": 174,
+    "보육·교육": 6,
+    "주거·자립": 6,
+    "행정·안전": 18,
+    "생활안정": 17,
+    "문화·환경": 14,
+    "임신·출산": 3,
+    "보호·돌봄": 2
   },
   "soon": [
     {
@@ -146,6 +174,20 @@
       "region": "전국/기관",
       "deadline": "2026-12-27",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120474"
+    },
+    {
+      "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "source": "K-Startup",
+      "region": "서울",
+      "deadline": "2026-12-27",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017"
+    },
+    {
+      "title": "2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고",
+      "source": "K-Startup",
+      "region": "인천",
+      "deadline": "2026-12-27",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935"
     },
     {
       "title": "[충남] 2027년 중국(상하이) 시장개척단 참가기업 추가모집 공고",
@@ -188,20 +230,6 @@
       "region": "전국/기관",
       "deadline": "2026-12-28",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435"
-    },
-    {
-      "title": "[세종] 2027년 (예비)마을기업 모집 공고",
-      "source": "기업마당",
-      "region": "세종",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427"
-    },
-    {
-      "title": "2027년 태국 방콕 호레카 전시회 (THAIFEX-HOREC Asia) 한국관 참가 모집 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128407"
     }
   ]
 }
