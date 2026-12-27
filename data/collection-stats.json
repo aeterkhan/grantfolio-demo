@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-27T11:32:06.663Z",
+  "generatedAt": "2026-12-27T13:26:40.027Z",
   "statsToday": "2026-12-27",
   "scoringToday": "2026-12-27",
   "total": 2157,
   "relevant": 1234,
-  "verifiedTotal": 995,
-  "amountTotal": 539,
-  "verifiedPct": 46,
-  "poolCount": 1753,
-  "llmCoveragePct": 52.7,
-  "summaryOnlyPct": 39,
-  "pendingVerifyCount": 829,
+  "verifiedTotal": 1152,
+  "amountTotal": 614,
+  "verifiedPct": 53,
+  "poolCount": 1748,
+  "llmCoveragePct": 82.8,
+  "summaryOnlyPct": 5.1,
+  "pendingVerifyCount": 301,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -32,14 +32,14 @@
     {
       "source": "K-Startup",
       "count": 596,
-      "verified": 0,
-      "amount": 0
+      "verified": 25,
+      "amount": 5
     },
     {
       "source": "보조금24",
       "count": 287,
-      "verified": 0,
-      "amount": 0
+      "verified": 132,
+      "amount": 70
     },
     {
       "source": "S2Bridge",
@@ -73,16 +73,16 @@
     }
   ],
   "verdicts": {
-    "바로 지원": 3,
-    "준비 후 지원": 13,
-    "모니터링": 1217,
-    "비추천": 1
+    "바로 지원": 2,
+    "준비 후 지원": 39,
+    "모니터링": 1191,
+    "비추천": 2
   },
   "deadline": {
     "active": 150,
     "soon7": 218,
-    "expired": 404,
-    "undated": 1385
+    "expired": 409,
+    "undated": 1380
   },
   "kinds": {
     "지원사업": 2082,
