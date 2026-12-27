@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T11:23:22.775Z",
-  "statsToday": "2026-12-26",
-  "scoringToday": "2026-12-26",
-  "total": 2158,
-  "relevant": 1235,
-  "verifiedTotal": 996,
+  "generatedAt": "2026-12-27T00:15:33.849Z",
+  "statsToday": "2026-12-27",
+  "scoringToday": "2026-12-27",
+  "total": 2157,
+  "relevant": 1234,
+  "verifiedTotal": 995,
   "amountTotal": 539,
   "verifiedPct": 46,
-  "poolCount": 1754,
+  "poolCount": 1753,
   "llmCoveragePct": 52.7,
   "summaryOnlyPct": 39,
   "pendingVerifyCount": 829,
@@ -25,8 +25,8 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1040,
-      "verified": 941,
+      "count": 1039,
+      "verified": 940,
       "amount": 521
     },
     {
@@ -75,17 +75,17 @@
   "verdicts": {
     "바로 지원": 3,
     "준비 후 지원": 13,
-    "모니터링": 1218,
+    "모니터링": 1217,
     "비추천": 1
   },
   "deadline": {
-    "active": 154,
-    "soon7": 214,
+    "active": 150,
+    "soon7": 218,
     "expired": 404,
-    "undated": 1386
+    "undated": 1385
   },
   "kinds": {
-    "지원사업": 2083,
+    "지원사업": 2082,
     "행사": 75
   },
   "regions": {
@@ -106,7 +106,7 @@
     "전북": 43,
     "부산": 41,
     "충남": 49,
-    "경남": 75,
+    "경남": 74,
     "경북": 65
   },
   "categories": {
@@ -122,7 +122,7 @@
     "컨퍼런스": 6,
     "사업공고": 50,
     "콘텐츠": 4,
-    "기술": 201,
+    "기술": 200,
     "수출": 120,
     "창업": 37,
     "경영": 304,
