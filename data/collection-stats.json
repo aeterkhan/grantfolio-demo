@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-28T07:29:37.758Z",
+  "generatedAt": "2026-12-28T09:32:13.400Z",
   "statsToday": "2026-12-28",
   "scoringToday": "2026-12-28",
-  "total": 2855,
-  "relevant": 1644,
-  "verifiedTotal": 1296,
-  "amountTotal": 697,
-  "verifiedPct": 45,
+  "total": 2857,
+  "relevant": 1646,
+  "verifiedTotal": 1304,
+  "amountTotal": 702,
+  "verifiedPct": 46,
   "open": {
-    "total": 1602,
-    "read": 1591,
+    "total": 1604,
+    "read": 1593,
     "valued": 1185,
-    "dated": 437,
+    "dated": 439,
     "undated": 1165,
     "readPct": 99.3,
     "overviews": 774
   },
-  "poolCount": 1604,
-  "llmCoveragePct": 98.6,
-  "summaryOnlyPct": 5.2,
-  "pendingVerifyCount": 22,
+  "poolCount": 1606,
+  "llmCoveragePct": 98.4,
+  "summaryOnlyPct": 5.1,
+  "pendingVerifyCount": 26,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -43,18 +43,18 @@
     {
       "source": "보조금24",
       "count": 913,
-      "verified": 241,
-      "amount": 137,
+      "verified": 249,
+      "amount": 142,
       "open": 361,
       "read": 361
     },
     {
       "source": "K-Startup",
-      "count": 651,
-      "verified": 47,
+      "count": 652,
+      "verified": 48,
       "amount": 12,
-      "open": 104,
-      "read": 104
+      "open": 105,
+      "read": 105
     },
     {
       "source": "S2Bridge",
@@ -81,46 +81,46 @@
       "read": 29
     },
     {
+      "source": "스타트업레시피",
+      "count": 4,
+      "verified": 1,
+      "amount": 0,
+      "open": 4,
+      "read": 4
+    },
+    {
       "source": "KOCCA",
       "count": 4,
       "verified": 4,
       "amount": 0,
       "open": 4,
       "read": 4
-    },
-    {
-      "source": "스타트업레시피",
-      "count": 3,
-      "verified": 2,
-      "amount": 0,
-      "open": 3,
-      "read": 3
     }
   ],
   "verdicts": {
     "바로 지원": 2,
     "준비 후 지원": 68,
-    "모니터링": 1572,
+    "모니터링": 1574,
     "비추천": 2
   },
   "deadline": {
-    "active": 168,
-    "soon7": 269,
+    "active": 171,
+    "soon7": 268,
     "expired": 477,
     "undated": 1941
   },
   "kinds": {
-    "지원사업": 2776,
+    "지원사업": 2778,
     "행사": 79
   },
   "regions": {
-    "전국/기관": 1068,
+    "전국/기관": 1069,
     "인천": 100,
     "대구": 74,
     "대전": 51,
     "서울": 175,
     "제주": 43,
-    "미상": 307,
+    "미상": 308,
     "강원": 89,
     "울산": 47,
     "경기": 279,
@@ -135,7 +135,7 @@
     "경남": 103
   },
   "categories": {
-    "기타": 337,
+    "기타": 338,
     "네트워킹": 18,
     "IR데모데이": 6,
     "액셀러레이팅": 8,
@@ -145,17 +145,17 @@
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
-    "경영": 308,
     "사업공고": 50,
     "콘텐츠": 4,
     "인력": 156,
     "기술": 207,
     "수출": 120,
+    "경영": 308,
     "창업": 39,
     "금융": 213,
     "내수": 58,
+    "창업교육": 31,
     "사업화": 63,
-    "창업교육": 30,
     "행사ㆍ네트워크": 57,
     "시설ㆍ공간ㆍ보육": 115,
     "멘토링ㆍ컨설팅ㆍ교육": 67,
