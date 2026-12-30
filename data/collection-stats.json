@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-28T13:48:49.759Z",
-  "statsToday": "2026-12-28",
-  "scoringToday": "2026-12-28",
-  "total": 2857,
-  "relevant": 1646,
-  "verifiedTotal": 1304,
-  "amountTotal": 702,
+  "generatedAt": "2026-12-30T01:48:54.400Z",
+  "statsToday": "2026-12-30",
+  "scoringToday": "2026-12-30",
+  "total": 2856,
+  "relevant": 1641,
+  "verifiedTotal": 1307,
+  "amountTotal": 708,
   "verifiedPct": 46,
   "open": {
-    "total": 1604,
-    "read": 1593,
-    "valued": 1185,
-    "dated": 439,
-    "undated": 1165,
+    "total": 1594,
+    "read": 1583,
+    "valued": 1182,
+    "dated": 426,
+    "undated": 1168,
     "readPct": 99.3,
     "overviews": 774
   },
-  "poolCount": 1606,
-  "llmCoveragePct": 98.4,
+  "poolCount": 1596,
+  "llmCoveragePct": 96.6,
   "summaryOnlyPct": 5.1,
-  "pendingVerifyCount": 26,
+  "pendingVerifyCount": 54,
   "auditMeta": {
     "date": "2026-12-03",
     "sample": 38,
@@ -34,11 +34,11 @@
   "sources": [
     {
       "source": "기업마당",
-      "count": 1053,
+      "count": 1052,
       "verified": 954,
-      "amount": 530,
-      "open": 1051,
-      "read": 1051
+      "amount": 536,
+      "open": 1050,
+      "read": 1050
     },
     {
       "source": "보조금24",
@@ -50,11 +50,11 @@
     },
     {
       "source": "K-Startup",
-      "count": 652,
+      "count": 649,
       "verified": 48,
       "amount": 12,
-      "open": 105,
-      "read": 105
+      "open": 98,
+      "read": 98
     },
     {
       "source": "S2Bridge",
@@ -65,6 +65,14 @@
       "read": 0
     },
     {
+      "source": "기업마당-행사",
+      "count": 52,
+      "verified": 23,
+      "amount": 2,
+      "open": 26,
+      "read": 26
+    },
+    {
       "source": "CCEI",
       "count": 50,
       "verified": 26,
@@ -73,25 +81,17 @@
       "read": 39
     },
     {
-      "source": "기업마당-행사",
-      "count": 50,
-      "verified": 22,
-      "amount": 2,
-      "open": 29,
-      "read": 29
+      "source": "KOCCA",
+      "count": 5,
+      "verified": 5,
+      "amount": 0,
+      "open": 5,
+      "read": 5
     },
     {
       "source": "스타트업레시피",
       "count": 4,
-      "verified": 1,
-      "amount": 0,
-      "open": 4,
-      "read": 4
-    },
-    {
-      "source": "KOCCA",
-      "count": 4,
-      "verified": 4,
+      "verified": 2,
       "amount": 0,
       "open": 4,
       "read": 4
@@ -99,40 +99,40 @@
   ],
   "verdicts": {
     "바로 지원": 2,
-    "준비 후 지원": 68,
-    "모니터링": 1574,
+    "준비 후 지원": 66,
+    "모니터링": 1571,
     "비추천": 2
   },
   "deadline": {
     "active": 171,
-    "soon7": 268,
-    "expired": 477,
-    "undated": 1941
+    "soon7": 255,
+    "expired": 486,
+    "undated": 1944
   },
   "kinds": {
-    "지원사업": 2778,
-    "행사": 79
+    "지원사업": 2775,
+    "행사": 81
   },
   "regions": {
-    "전국/기관": 1069,
-    "인천": 100,
-    "대구": 74,
-    "대전": 51,
+    "전국/기관": 1073,
+    "인천": 101,
+    "대구": 75,
+    "대전": 49,
     "서울": 175,
     "제주": 43,
-    "미상": 308,
+    "미상": 309,
     "강원": 89,
     "울산": 47,
-    "경기": 279,
+    "경기": 278,
     "전남": 18,
-    "세종": 15,
+    "세종": 14,
     "충북": 57,
-    "광주": 139,
-    "전북": 70,
+    "광주": 140,
+    "전북": 71,
     "부산": 60,
-    "충남": 73,
-    "경북": 87,
-    "경남": 103
+    "충남": 71,
+    "경북": 88,
+    "경남": 98
   },
   "categories": {
     "기타": 338,
@@ -140,25 +140,25 @@
     "IR데모데이": 6,
     "액셀러레이팅": 8,
     "오픈이노베이션": 17,
-    "글로벌": 19,
+    "글로벌": 20,
     "보육": 26,
     "IR데모데이참관": 5,
     "콜렉티브임팩트": 5,
     "컨퍼런스": 6,
     "사업공고": 50,
-    "콘텐츠": 4,
-    "인력": 156,
-    "기술": 207,
-    "수출": 120,
-    "경영": 308,
-    "창업": 39,
-    "금융": 213,
+    "콘텐츠": 5,
+    "경영": 305,
+    "기술": 210,
+    "수출": 118,
+    "인력": 157,
     "내수": 58,
-    "창업교육": 31,
-    "사업화": 63,
+    "금융": 213,
+    "창업": 41,
     "행사ㆍ네트워크": 57,
     "시설ㆍ공간ㆍ보육": 115,
-    "멘토링ㆍ컨설팅ㆍ교육": 67,
+    "창업교육": 31,
+    "사업화": 60,
+    "멘토링ㆍ컨설팅ㆍ교육": 66,
     "판로ㆍ해외진출": 3,
     "융자ㆍ보증": 1,
     "기술개발(R&amp;D)": 2,
@@ -175,88 +175,88 @@
   },
   "soon": [
     {
-      "title": "[충남] 2027년 중국(상하이) 시장개척단 참가기업 추가모집 공고",
+      "title": "[경기] 2027년 예비마을기업 지정 연장(변경) 공고",
       "source": "기업마당",
-      "region": "충남",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527"
+      "region": "경기",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128550"
     },
     {
-      "title": "[강원] 인제군 2027년 캐나다 진출 지원사업 참가기업 모집 공고",
-      "source": "기업마당",
-      "region": "강원",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128507"
-    },
-    {
-      "title": "[경남] 하동군 2027년 차ㆍ다기ㆍ다구 박람회 참가업체 부스비 지원사업 모집 공고",
+      "title": "[경남] 2027년 특구사업자 책임보험 지원 프로그램 모집 공고(경남 생활 밀착형 수소모빌리티 규제자유특구)",
       "source": "기업마당",
       "region": "경남",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128469"
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128549"
     },
     {
-      "title": "[대전] 2027년 방산분야 직무 체험형 인턴십 프로그램 참여기업 모집 공고(방산분야 협약형 특성화고 육성 지원사업)",
-      "source": "기업마당",
-      "region": "대전",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128455"
-    },
-    {
-      "title": "2026년 하반기 창업보육센터 신규 사업자 모집 공고",
+      "title": "2027년 중국 베이징 공작기계 전시회(CIMT 2027) 한국관 참가기업 모집 공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128454"
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128546"
     },
     {
-      "title": "2027년 WHX(World Health Expo) Dubai 부스 참여 기업 모집 공고",
+      "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
+      "source": "기업마당",
+      "region": "서울",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490"
+    },
+    {
+      "title": "[부산] 2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업 공고",
+      "source": "기업마당",
+      "region": "부산",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483"
+    },
+    {
+      "title": "2027년 H-E-B Central Market 유통망 입점 지원 사업 공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435"
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128422"
     },
     {
-      "title": "[세종] 2027년 (예비)마을기업 모집 공고",
+      "title": "[경남] 2027년 마을기업 모집 공고",
       "source": "기업마당",
-      "region": "세종",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427"
+      "region": "경남",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128376"
     },
     {
-      "title": "2027년 태국 방콕 호레카 전시회 (THAIFEX-HOREC Asia) 한국관 참가 모집 공고",
+      "title": "[제주] 2027년 어업기반정비사업(양식어장자동화시설장비지원) 대상자 모집 공고",
       "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128407"
+      "region": "제주",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128373"
     },
     {
-      "title": "2027년 양자산업협력사업 시행계획 수시 공고",
-      "source": "기업마당",
-      "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128397"
-    },
-    {
-      "title": "2027년 일본 치바 건설기계 및 건설기술 시장진출 수출컨소시엄 (CSPI 2027) 한국관 참가기업 모집 공고",
+      "title": "2026년 IoT가전 개발 및 데이터분석 수요기업 모집 공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128394"
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348"
     },
     {
-      "title": "[충남] 2027년 (예비)마을기업 지정계획 공고",
-      "source": "기업마당",
-      "region": "충남",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128378"
-    },
-    {
-      "title": "2027년 대한민국 수산대전 참여 유통업체 모집 공고",
+      "title": "재생에너지 출력기준 자율접속제도 시범사업 재공고",
       "source": "기업마당",
       "region": "전국/기관",
-      "deadline": "2026-12-28",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128372"
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128313"
+    },
+    {
+      "title": "2027년 신성장 분야 혁신기업 육성  참여기업 모집 공고",
+      "source": "기업마당",
+      "region": "전국/기관",
+      "deadline": "2026-12-30",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288"
+    },
+    {
+      "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+      "source": "K-Startup",
+      "region": "전국/기관",
+      "deadline": "2026-12-30",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027"
     }
   ]
 }
