@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,31215,a=>{"use strict";a.s(["extractText",0,function(a){return{format:"text",text:a,tables:[]}}])}]);
