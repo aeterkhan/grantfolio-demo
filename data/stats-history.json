@@ -233,5 +233,14 @@
     "verifiedPct": 46,
     "dated": 451,
     "read": 1612
+  },
+  {
+    "date": "2026-12-31",
+    "total": 2869,
+    "relevant": 1643,
+    "verified": 1318,
+    "verifiedPct": 46,
+    "dated": 433,
+    "read": 1594
   }
 ]
